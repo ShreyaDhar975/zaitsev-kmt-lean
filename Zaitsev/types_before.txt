@@ -1,0 +1,332 @@
+Zaitsev.claim_1_2a : ∃ c, 0 < c ∧ ∀ (d : ℕ) (τ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), 0 ≤ τ → MeasureTheory.IsProbabilityMeasure F → (∀ᵐ (x : Zaitsev.Vec d) ∂F, Zaitsev.enorm2 x ≤ τ) → Zaitsev.ClassA d (c * τ) F -- hash 3273451726
+Zaitsev.claim_1_4a : ∀ (d : ℕ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), MeasureTheory.IsProbabilityMeasure F → (∃ V ∈ nhds 0, ∀ h ∈ V, MeasureTheory.Integrable (fun x => Real.exp (Zaitsev.dot h x)) F) → ∃ c, Zaitsev.ClassA d c F -- hash 916031919
+Zaitsev.claim_5_0 : ∀ (d N : ℕ) (Fξ GY : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)), (∀ (k : ℕ), MeasureTheory.IsProbabilityMeasure (Fξ k)) → (∀ (k : ℕ), MeasureTheory.IsProbabilityMeasure (GY k)) → (∀ (k : ℕ), (GY k).AbsolutelyContinuous MeasureTheory.volume) → ∀ (SF SG : Zaitsev.CDFSystem d), Zaitsev.IsCDFSystem N (Zaitsev.piLaws N Fξ) SF → Zaitsev.IsCDFSystem N (Zaitsev.piLaws N GY) SG → MeasureTheory.Measure.map (Zaitsev.schemeMap SG SF N) (Zaitsev.piLaws N GY) = Zaitsev.piLaws N Fξ -- hash 508048314
+Zaitsev.claim_6_14 : ∀ (H : Zaitsev.SmoothH), ∃ c₁₄ c₁₅, 0 < c₁₄ ∧ 1 ≤ c₁₅ ∧ (∀ (d : ℕ), Zaitsev.ClassA d c₁₄ (Zaitsev.Klaw H d)) ∧ (∀ (d : ℕ) (τ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ τ → Zaitsev.StdSummand d τ F → Zaitsev.ClassA d (c₁₅ * τ) (Zaitsev.Psi H F) ∧ ∃ p, ContDiff ℝ (↑⊤) p ∧ (∀ (x : Zaitsev.Vec d), 0 ≤ p x) ∧ Zaitsev.Psi H F = MeasureTheory.volume.withDensity fun x => ENNReal.ofReal (p x)) ∧ ∀ (d : ℕ) (τ : ℝ) (m : ℕ) (G : Fin m → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ τ → (∀ (i : Fin m), ∃ F, Zaitsev.StdSummand d τ F ∧ G i = Zaitsev.Psi H F) → Zaitsev.ClassA d (c₁₅ * τ) (Zaitsev.sumLaw G) -- hash 1304622913
+Zaitsev.claim_6_61 : ∀ (H : Zaitsev.SmoothH),
+  ∃ c₄₀ c₄₂ cs,
+    0 < c₄₀ ∧
+      0 < c₄₂ ∧
+        0 < cs ∧
+          ∀ (d N : ℕ) (τ : ℝ) (F : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+            1 ≤ d →
+              1 ≤ N →
+                1 ≤ τ →
+                  (∀ (k : ℕ), Zaitsev.StdSummand d τ (F k)) →
+                    ∀ (SF SG : Zaitsev.CDFSystem d),
+                      Zaitsev.IsCDFSystem N (Zaitsev.piLaws N fun k => Zaitsev.Psi H (F k)) SF →
+                        Zaitsev.IsCDFSystem N (Zaitsev.piLaws N fun x => Zaitsev.stdGauss d) SG →
+                          ∀ (M : ℕ),
+                            1 ≤ M →
+                              M < N →
+                                ↑d ^ (3 / 2) * τ ≤ cs * 2 ^ (↑M / 2) →
+                                  ∀ᵐ (y : Fin (2 ^ N) → Zaitsev.Vec d) ∂Zaitsev.piLaws N fun x => Zaitsev.stdGauss d,
+                                    have X := Zaitsev.schemeX SG SF N (Zaitsev.ext0 y);
+                                    have Y := Zaitsev.ext0 y;
+                                    have dt := ↑d ^ (3 / 2) * τ;
+                                    have yy := c₄₀ / dt;
+                                    have W := fun n l => if ‖Zaitsev.blockSum X n l‖ ≤ yy * 2 ^ n then 2 ^ (-↑n) * ‖Zaitsev.blockSum X n l‖ ^ 2 else 0;
+                                    (∀ l < 2 ^ (N - M), ‖Zaitsev.blockSum X M l‖ ≤ yy * 2 ^ M) → ∀ (k : ℕ), 1 ≤ k → k ≤ 2 ^ (N - M) → ‖Zaitsev.partialSum X (k * 2 ^ M) - Zaitsev.partialSum Y (k * 2 ^ M)‖ ≤ c₄₂ * dt * (↑N + W M (Zaitsev.lIdx M (k * 2 ^ M)) + ∑ n ∈ Finset.Ico M N, W n (Zaitsev.sibling (Zaitsev.lIdx n (k * 2 ^ M)))) -- hash 698719526
+Zaitsev.claim_8_0 : ∀ (H : Zaitsev.SmoothH) (d : ℕ) (D : Zaitsev.S8Data d) (F E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ D.p → D.K * D.p ≤ D.N → (∀ (k : ℕ), MeasureTheory.IsProbabilityMeasure (F k)) → (∀ (k : ℕ), MeasureTheory.IsProbabilityMeasure (E k)) → D.Valid H F E → MeasureTheory.Measure.map D.map (Zaitsev.piLaws D.N fun k => Zaitsev.Psi H (E k)) = Zaitsev.piLaws D.N F -- hash 1402327341
+Zaitsev.classA_conv : ∀ (d : ℕ) (τ : ℝ) (F G : MeasureTheory.Measure (Zaitsev.Vec d)), Zaitsev.ClassA d τ F → Zaitsev.ClassA d τ G → Zaitsev.ClassA d τ (Zaitsev.convV F G) -- hash 3296504078
+Zaitsev.classA_mono : ∀ (d : ℕ) (τ τ' : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), τ ≤ τ' → Zaitsev.ClassA d τ F → Zaitsev.ClassA d τ' F -- hash 2731674482
+Zaitsev.classA_zero_iff : ∀ (d : ℕ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), Zaitsev.ClassA d 0 F ↔ ∃ m Q, (∃ S, S.PosSemidef ∧ ∀ (t : Zaitsev.Vec d), Q t = Zaitsev.dot t (S.mulVec t)) ∧ Zaitsev.IsGaussianLaw F m Q -- hash 1244071876
+Zaitsev.cor_1_4 : ∀ (d : ℕ) (F : MeasureTheory.Measure (Zaitsev.Vec d)) [MeasureTheory.IsProbabilityMeasure F], (∃ V ∈ nhds 0, ∀ h ∈ V, MeasureTheory.Integrable (fun x => Real.exp (Zaitsev.dot h x)) F) → ∃ G, ∃ (_ : Zaitsev.IsGaussianLaw G (Zaitsev.meanV F) (Zaitsev.covQuad F)), ∃ μ, MeasureTheory.IsProbabilityMeasure μ ∧ (MeasureTheory.Measure.map Prod.fst μ = MeasureTheory.Measure.infinitePi fun x => F) ∧ (MeasureTheory.Measure.map Prod.snd μ = MeasureTheory.Measure.infinitePi fun x => G) ∧ ∀ᵐ (q : (ℕ → Zaitsev.Vec d) × (ℕ → Zaitsev.Vec d)) ∂μ, ∃ C, ∀ (n : ℕ), 2 ≤ n → ‖Zaitsev.partialSum q.1 n - Zaitsev.partialSum q.2 n‖ ≤ C * Real.log ↑n -- hash 3242173330
+Zaitsev.cor_2_6 : ∀ (d : ℕ) (τ : ℝ) (F₁ F₂ : MeasureTheory.Measure (Zaitsev.Vec d)), Zaitsev.PairR d τ 0 F₁ F₂ → (∀ (m : ℕ) (A : Matrix (Fin m) (Fin d) ℝ) (y : Zaitsev.Vec m), Zaitsev.PairR m (Zaitsev.opNorm2 A * τ) 0 (MeasureTheory.Measure.map (fun x => A.mulVec x + y) F₁) (MeasureTheory.Measure.map (fun x => A.mulVec x + y) F₂)) ∧ (∀ (a : ℝ), Zaitsev.PairR d (|a| * τ) 0 (MeasureTheory.Measure.map (fun x => a • x) F₁) (MeasureTheory.Measure.map (fun x => a • x) F₂)) ∧ ∀ (k : ℕ) (ι : Fin k → Fin d), Function.Injective ι → Zaitsev.PairR k τ 0 (MeasureTheory.Measure.map (fun x => x ∘ ι) F₁) (MeasureTheory.Measure.map (fun x => x ∘ ι) F₂) -- hash 3319341277
+Zaitsev.cor_5_3 : ∀ (N m r s : ℕ), 1 ≤ m → m = (2 * s + 1) * 2 ^ r → m ≤ 2 ^ N → ∀ (d : ℕ) (x y : ℕ → Zaitsev.Vec d), ‖Zaitsev.partialSum x m - Zaitsev.partialSum y m‖ ≤ ‖Zaitsev.blockSum x N 0 - Zaitsev.blockSum y N 0‖ + ∑ n ∈ Finset.Ioc r N, ‖Zaitsev.blockDiff x n (Zaitsev.lIdx n m) - Zaitsev.blockDiff y n (Zaitsev.lIdx n m)‖ -- hash 839839995
+Zaitsev.eq_2_2 : ∀ (d : ℕ) (τ : ℝ) (F G : MeasureTheory.Measure (Zaitsev.Vec d)) (h : Zaitsev.Vec d), Zaitsev.ClassA d τ F → Zaitsev.ClassA d τ G → Zaitsev.enorm2 h * τ < 1 → Zaitsev.conj (Zaitsev.convV F G) h = Zaitsev.convV (Zaitsev.conj F h) (Zaitsev.conj G h) -- hash 3471451850
+Zaitsev.eq_5_12 : ∀ (d : ℕ) (SG SF : Zaitsev.CDFSystem d) (N : ℕ) (y : ℕ → Zaitsev.Vec d) (n k : ℕ), n ≤ N → Zaitsev.blockSum (Zaitsev.schemeX SG SF N y) n k = Zaitsev.schemeU SG SF N y (N - n) k ∧ (1 ≤ n → Zaitsev.blockDiff (Zaitsev.schemeX SG SF N y) n k = Zaitsev.schemeUt SG SF N y n k) -- hash 2888830835
+Zaitsev.eq_8_14 : ∀ (d N : ℕ) (x y : ℕ → Zaitsev.Vec d) (j s : ℕ), 1 ≤ j → j ≤ 2 ^ N → s ≤ N → ‖Zaitsev.partialSum x j - Zaitsev.partialSum y j‖ ≤ ‖Zaitsev.blockSum x N 0 - Zaitsev.blockSum y N 0‖ + ∑ n ∈ Finset.Ioc s N, ‖Zaitsev.blockDiff x n (Zaitsev.lIdx n j) - Zaitsev.blockDiff y n (Zaitsev.lIdx n j)‖ + ‖Zaitsev.partialSum x (Zaitsev.S8Data.kIdx s j * 2 ^ s) - Zaitsev.partialSum x j‖ + ‖Zaitsev.partialSum y (Zaitsev.S8Data.kIdx s j * 2 ^ s) - Zaitsev.partialSum y j‖ -- hash 3590544794
+Zaitsev.eq_8_9 : ∀ (H : Zaitsev.SmoothH) (d : ℕ) (E : MeasureTheory.Measure (Zaitsev.Vec d)) (lam : ℝ), 1 ≤ lam → MeasureTheory.IsProbabilityMeasure E → (∀ᵐ (x : Zaitsev.Vec d) ∂E, ‖x‖ ≤ lam) → ∀ᵐ (x : Zaitsev.Vec d) ∂Zaitsev.Psi H E, ‖x‖ ≤ 4 * lam -- hash 3131960060
+Zaitsev.eq_8_98_8_100 : ∀ (H : Zaitsev.SmoothH) (v : ℝ),
+  5 / 8 ≤ v →
+    v < 2 / 3 →
+      ∃ ab,
+        0 < ab ∧
+          ∀ (a₁ a₂ : ℝ),
+            0 < a₁ →
+              a₁ ≤ ab →
+                0 < a₂ →
+                  a₂ ≤ ab →
+                    a₂ ≤ a₁ ^ 2 →
+                      ∃ a,
+                        0 < a ∧
+                          ∀ (d : ℕ) (τ lam : ℝ) (F E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+                            Zaitsev.Sec8Hyp d τ lam F E →
+                              ∀ (D : Zaitsev.S8Data d),
+                                D.p = Zaitsev.sec8p v a₁ lam τ d →
+                                  D.Valid H F E →
+                                    have ε := a₁ ^ 2 / (512 * lam * ↑d ^ 3 * τ ^ 2);
+                                    have src := Zaitsev.piLaws D.N fun k => Zaitsev.Psi H (E k);
+                                    (D.N = Zaitsev.sec8M a₂ τ d D.p + D.K * D.p → ∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * Zaitsev.Delta (D.map y) y)) ∂src ≤ ENNReal.ofReal (Real.exp (a * ↑D.N * (lam * ↑d ^ (3 / 2) * τ) ^ (1 / v)))) ∧ (D.N = Zaitsev.sec8M a₂ τ d D.p → D.K = 0 → ∀ N' ≤ D.N, ∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * Zaitsev.DeltaSeq (2 ^ N') (D.Xt (Zaitsev.ext0 y)) (Zaitsev.ext0 y))) ∂src ≤ ENNReal.ofReal (Real.exp (a * (↑N' + ↑D.p) * (lam * ↑d ^ (3 / 2) * τ) ^ (1 / v)))) -- hash 2800869454
+Zaitsev.gaussian_mem_classA : ∀ (d : ℕ) (G : MeasureTheory.Measure (Zaitsev.Vec d)) (m : Zaitsev.Vec d) (Q : Zaitsev.Vec d → ℝ), (∃ S, S.PosSemidef ∧ ∀ (t : Zaitsev.Vec d), Q t = Zaitsev.dot t (S.mulVec t)) → Zaitsev.IsGaussianLaw G m Q → ∀ (τ : ℝ), 0 ≤ τ → Zaitsev.ClassA d τ G -- hash 2252601452
+Zaitsev.lemma_2_11 : ∀ (d n : ℕ) (τ : ℝ) (F : Fin n → MeasureTheory.Measure (Zaitsev.Vec d)),
+  1 ≤ d →
+    0 < τ →
+      (∀ (i : Fin n), Zaitsev.ClassA d τ (F i)) →
+        (∀ (i : Fin n), Zaitsev.HasMeanZero (F i)) →
+          have B2 := Zaitsev.lamMax d fun v => ∑ i, Zaitsev.covQuad (F i) v;
+          (∀ (h : ℝ), 0 ≤ h → h * τ < 1 → ∫⁻ (x : Fin n → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (h * ‖∑ i, x i‖)) ∂MeasureTheory.Measure.pi F ≤ ENNReal.ofReal (2 * ↑d * Real.exp (h ^ 2 * B2))) ∧ (∀ (t : ℝ), 0 ≤ t → t * τ < 1 / 2 → ∫⁻ (x : Fin n → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (t * Zaitsev.Delta x 0)) ∂MeasureTheory.Measure.pi F ≤ ENNReal.ofReal (3 * ↑d * Real.exp (4 * t ^ 2 * B2))) ∧ ∀ (x₀ : ℝ), (MeasureTheory.Measure.pi F) {x | x₀ ≤ Zaitsev.Delta x 0} ≤ ENNReal.ofReal (2 * ↑d * max (Real.exp (-(x₀ ^ 2 / (4 * B2)))) (Real.exp (-(x₀ / (4 * τ))))) -- hash 3773006472
+Zaitsev.lemma_2_4 : ∀ (d : ℕ) (τ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec d)) (h : Zaitsev.Vec d), Zaitsev.ClassA d τ F → Zaitsev.HasMeanZero F → Zaitsev.enorm2 h * τ < 1 → (∀ (u : Zaitsev.Vec d), |Zaitsev.covQuad (Zaitsev.conj F h) u - Zaitsev.covQuad F u| ≤ Zaitsev.covQuad F u * (Zaitsev.enorm2 h * τ)) ∧ |Real.log (∫ (x : Zaitsev.Vec d), Real.exp (Zaitsev.dot h x) ∂F) - Zaitsev.covQuad F h / 2| ≤ Zaitsev.covQuad F h / 2 * (Zaitsev.enorm2 h * τ / 3) ∧ (∀ (φ : (Fin d → ℂ) → ℂ), Zaitsev.IsLogLaplace τ F φ → ‖(φ fun i => Complex.I * ↑(h i)) + ↑(Zaitsev.covQuad F h / 2)‖ ≤ Zaitsev.covQuad F h / 2 * (Zaitsev.enorm2 h * τ / 3)) ∧ (Zaitsev.enorm2 h * τ ≤ 1 / 2 → Zaitsev.ClassA d (2 * τ) (Zaitsev.conj F h)) -- hash 3256832492
+Zaitsev.lemma_2_5 : ∀ (d : ℕ) (τ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), Zaitsev.ClassA d τ F → (∀ (m : ℕ) (A : Matrix (Fin m) (Fin d) ℝ) (y : Zaitsev.Vec m), Zaitsev.ClassA m (Zaitsev.opNorm2 A * τ) (MeasureTheory.Measure.map (fun x => A.mulVec x + y) F)) ∧ (∀ (a : ℝ), Zaitsev.ClassA d (|a| * τ) (MeasureTheory.Measure.map (fun x => a • x) F)) ∧ ∀ (k : ℕ) (ι : Fin k → Fin d), Function.Injective ι → Zaitsev.ClassA k τ (MeasureTheory.Measure.map (fun x => x ∘ ι) F) -- hash 1852294127
+Zaitsev.lemma_2_7 : ∀ (d₁ d₂ : ℕ) (τ : ℝ) (F₁ : MeasureTheory.Measure (Zaitsev.Vec d₁)) (F₂ : MeasureTheory.Measure (Zaitsev.Vec d₂)), Zaitsev.ClassA d₁ τ F₁ → Zaitsev.ClassA d₂ τ F₂ → Zaitsev.ClassA (d₁ + d₂) τ (Zaitsev.prodLaw F₁ F₂) -- hash 3211543609
+Zaitsev.lemma_2_8 : ∀ (d₁ d₂ : ℕ) (τ : ℝ) (F₁ G₁ : MeasureTheory.Measure (Zaitsev.Vec d₁)) (F₂ G₂ : MeasureTheory.Measure (Zaitsev.Vec d₂)), Zaitsev.PairR d₁ τ 0 F₁ G₁ → Zaitsev.PairR d₂ τ 0 F₂ G₂ → Zaitsev.PairR (d₁ + d₂) τ 0 (Zaitsev.prodLaw F₁ F₂) (Zaitsev.prodLaw G₁ G₂) -- hash 1400943010
+Zaitsev.lemma_3_1 : ∃ c₁ c₂ c₃ c₄,
+  0 < c₁ ∧
+    0 < c₂ ∧
+      0 < c₃ ∧
+        0 < c₄ ∧
+          ∀ (d : ℕ) (τ σ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec (d + 1))),
+            Zaitsev.Hyp214 d τ σ F →
+              τ * (↑d + 1) ^ (3 / 2) ≤ c₁ * σ →
+                ∀ (p : Zaitsev.Vec (d + 1) → ℝ),
+                  Zaitsev.IsContDensity F p →
+                    ∀ (x' : Zaitsev.Vec d),
+                      ‖x'‖ ≤ c₂ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                        ∀ (z : ℝ),
+                          |z| ≤ c₃ * σ ^ 2 / ((↑d + 1) * τ) →
+                            have δ := Zaitsev.enorm2 x' / σ;
+                            have γ := c₄ * τ * ((↑d + 1) ^ (3 / 2) + (↑d + 1) * δ * (1 + |z| / σ) + z ^ 2 / σ ^ 2);
+                            Zaitsev.PhiS σ (z - γ) < ∫ (y : ℝ) in Set.Iic z, Zaitsev.condDensShift τ F p x' y ∧ ∫ (y : ℝ) in Set.Iic z, Zaitsev.condDensShift τ F p x' y < Zaitsev.PhiS σ (z + γ) -- hash 913693953
+Zaitsev.lemma_3_2 : ∃ c₅ c₆ c₇ c₈,
+  0 < c₅ ∧
+    0 < c₆ ∧
+      0 < c₇ ∧
+        0 < c₈ ∧
+          ∀ (d : ℕ) (τ σ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec (d + 1))),
+            Zaitsev.Hyp214 d τ σ F →
+              τ * (↑d + 1) ^ (3 / 2) ≤ c₅ * σ →
+                ∀ (p : Zaitsev.Vec (d + 1) → ℝ),
+                  Zaitsev.IsContDensity F p →
+                    ∀ (x' : Zaitsev.Vec d),
+                      ‖x'‖ ≤ c₆ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                        have δ := Zaitsev.enorm2 x' / σ;
+                        have b := c₇ * σ ^ 2 / ((↑d + 1) * τ);
+                        have lamf := fun u => c₈ * τ * ((↑d + 1) ^ (3 / 2) + (↑d + 1) * δ + u * ((↑d + 1) * δ / σ + u / σ ^ 2));
+                        have v := Zaitsev.condDensShift τ F p x';
+                        ∀ (z : ℝ), 4 * σ ≤ z → z ≤ b → (∫ (u : ℝ) in z + lamf (2 * z)..b, Zaitsev.phiS σ u ≤ ∫ (y : ℝ) in z..b, v y ∧ ∫ (y : ℝ) in z..b, v y ≤ ∫ (u : ℝ) in Set.Ioi (z - lamf z), Zaitsev.phiS σ u) ∧ (∫ (u : ℝ) in z + lamf (2 * z)..b, Zaitsev.phiS σ u ≤ ∫ (y : ℝ) in -b..-z, v y ∧ ∫ (y : ℝ) in -b..-z, v y ≤ ∫ (u : ℝ) in Set.Ioi (z - lamf z), Zaitsev.phiS σ u) ∧ lamf z ≤ z / 8 -- hash 3073971022
+Zaitsev.lemma_3_3 : ∃ c₁₁ c₁₂ c₁₃ c₁₄,
+  0 < c₁₁ ∧
+    0 < c₁₂ ∧
+      0 < c₁₃ ∧
+        0 < c₁₄ ∧
+          ∀ (d : ℕ) (τ σ : ℝ) (F : MeasureTheory.Measure (Zaitsev.Vec (d + 1))),
+            Zaitsev.Hyp214 d τ σ F →
+              τ * (↑d + 1) ^ (3 / 2) ≤ c₁₁ * σ →
+                ∀ (p : Zaitsev.Vec (d + 1) → ℝ),
+                  Zaitsev.IsContDensity F p →
+                    ∀ (x' : Zaitsev.Vec d),
+                      ‖x'‖ ≤ c₁₂ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                        have δ := Zaitsev.enorm2 x' / σ;
+                        have muf := fun u => c₁₄ * τ * ((↑d + 1) ^ (3 / 2) + (↑d + 1) * δ + u * ((↑d + 1) * δ / σ + u / σ ^ 2));
+                        have v := Zaitsev.condDensShift τ F p x';
+                        ∀ (z : ℝ), 4 * σ ≤ z → z ≤ c₁₃ * σ ^ 2 / ((↑d + 1) * τ) → (∫ (u : ℝ) in Set.Ioi (z + muf (2 * z)), Zaitsev.phiS σ u < ∫ (y : ℝ) in Set.Ioi z, v y ∧ ∫ (y : ℝ) in Set.Ioi z, v y < ∫ (u : ℝ) in Set.Ioi (z - muf z), Zaitsev.phiS σ u) ∧ (∫ (u : ℝ) in Set.Ioi (z + muf (2 * z)), Zaitsev.phiS σ u < ∫ (y : ℝ) in Set.Iic (-z), v y ∧ ∫ (y : ℝ) in Set.Iic (-z), v y < ∫ (u : ℝ) in Set.Ioi (z - muf z), Zaitsev.phiS σ u) ∧ muf z ≤ z / 4 -- hash 2797222287
+Zaitsev.lemma_4_1 : ∃ c₁ c₂ c₃ c₄,
+  0 < c₁ ∧
+    0 < c₂ ∧
+      0 < c₃ ∧
+        0 < c₄ ∧
+          ∀ (d : ℕ) (τ σ : ℝ) (F₁ F₂ : MeasureTheory.Measure (Zaitsev.Vec (d + 1))),
+            Zaitsev.Hyp215 d τ σ F₁ F₂ →
+              τ * (↑d + 1) ^ (3 / 2) ≤ c₁ * σ →
+                ∀ (p₁ p₂ : Zaitsev.Vec (d + 1) → ℝ),
+                  Zaitsev.IsContDensity F₁ p₁ →
+                    Zaitsev.IsContDensity F₂ p₂ →
+                      ∀ (x₁ x₂ : Zaitsev.Vec d),
+                        ‖x₁‖ ≤ c₂ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                          ‖x₂‖ ≤ c₂ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                            ∀ (z : ℝ),
+                              |z| ≤ c₃ * σ ^ 2 / ((↑d + 1) * τ) →
+                                have Λ := Zaitsev.enorm2 (x₁ - x₂) / σ;
+                                have Γ := max (Zaitsev.enorm2 x₁) (Zaitsev.enorm2 x₂) / σ;
+                                have δ := Γ ^ 2 + σ / τ * Λ;
+                                have ϕ := c₄ * (τ ^ 2 / σ) * ((↑d + 1) ^ 2 + δ * (↑d + 1 + |z| / σ) + |z| ^ 3 / σ ^ 3);
+                                have v₁ := Zaitsev.condDensShift τ F₁ p₁ x₁;
+                                have v₂ := Zaitsev.condDensShift τ F₂ p₂ x₂;
+                                ∫ (y : ℝ) in Set.Iic (z - ϕ), v₁ y < ∫ (y : ℝ) in Set.Iic z, v₂ y ∧ ∫ (y : ℝ) in Set.Iic z, v₂ y < ∫ (y : ℝ) in Set.Iic (z + ϕ), v₁ y -- hash 2423998069
+Zaitsev.lemma_4_2 : ∃ c₅ c₆ c₇ c₈,
+  0 < c₅ ∧
+    0 < c₆ ∧
+      0 < c₇ ∧
+        0 < c₈ ∧
+          ∀ (d : ℕ) (τ σ : ℝ) (F₁ F₂ : MeasureTheory.Measure (Zaitsev.Vec (d + 1))),
+            Zaitsev.Hyp215 d τ σ F₁ F₂ →
+              τ * (↑d + 1) ^ (3 / 2) ≤ c₅ * σ →
+                ∀ (p₁ p₂ : Zaitsev.Vec (d + 1) → ℝ),
+                  Zaitsev.IsContDensity F₁ p₁ →
+                    Zaitsev.IsContDensity F₂ p₂ →
+                      ∀ (x₁ x₂ : Zaitsev.Vec d),
+                        ‖x₁‖ ≤ c₆ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                          ‖x₂‖ ≤ c₆ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                            have Λ := Zaitsev.enorm2 (x₁ - x₂) / σ;
+                            have Γ := max (Zaitsev.enorm2 x₁) (Zaitsev.enorm2 x₂) / σ;
+                            have δ := Γ ^ 2 + σ / τ * Λ;
+                            have b := c₇ * σ ^ 2 / ((↑d + 1) * τ);
+                            have β := fun u => c₈ * τ ^ 2 / σ * ((↑d + 1) ^ 2 + (↑d + 1) * δ + u * (δ / σ + u ^ 2 / σ ^ 3));
+                            have v₁ := Zaitsev.condDensShift τ F₁ p₁ x₁;
+                            have v₂ := Zaitsev.condDensShift τ F₂ p₂ x₂;
+                            ∀ (z : ℝ), 10 * σ ≤ z → z ≤ b → (∫ (u : ℝ) in z + β (5 * z / 4)..b, v₁ u ≤ ∫ (y : ℝ) in z..b, v₂ y ∧ ∫ (y : ℝ) in z..b, v₂ y ≤ ∫ (u : ℝ) in Set.Ioi (z - β z), v₁ u) ∧ (∫ (u : ℝ) in -b..-z - β (5 * z / 4), v₁ u ≤ ∫ (y : ℝ) in -b..-z, v₂ y ∧ ∫ (y : ℝ) in -b..-z, v₂ y ≤ ∫ (u : ℝ) in Set.Iic (-z + β z), v₁ u) ∧ β z ≤ z / 8 -- hash 1463746913
+Zaitsev.lemma_4_3 : ∃ c₁₁ c₁₂ c₁₃ c₁₄,
+  0 < c₁₁ ∧
+    0 < c₁₂ ∧
+      0 < c₁₃ ∧
+        0 < c₁₄ ∧
+          ∀ (d : ℕ) (τ σ : ℝ) (F₁ F₂ : MeasureTheory.Measure (Zaitsev.Vec (d + 1))),
+            Zaitsev.Hyp215 d τ σ F₁ F₂ →
+              τ * (↑d + 1) ^ (3 / 2) ≤ c₁₁ * σ →
+                ∀ (p₁ p₂ : Zaitsev.Vec (d + 1) → ℝ),
+                  Zaitsev.IsContDensity F₁ p₁ →
+                    Zaitsev.IsContDensity F₂ p₂ →
+                      ∀ (x₁ x₂ : Zaitsev.Vec d),
+                        ‖x₁‖ ≤ c₁₂ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                          ‖x₂‖ ≤ c₁₂ * σ ^ 2 / ((↑d + 1) ^ (3 / 2) * τ) →
+                            have Λ := Zaitsev.enorm2 (x₁ - x₂) / σ;
+                            have Γ := max (Zaitsev.enorm2 x₁) (Zaitsev.enorm2 x₂) / σ;
+                            have δ := Γ ^ 2 + σ / τ * Λ;
+                            have nuf := fun u => c₁₄ * τ ^ 2 / σ * ((↑d + 1) ^ 2 + (↑d + 1) * δ + u * (δ / σ + u ^ 2 / σ ^ 3));
+                            have v₁ := Zaitsev.condDensShift τ F₁ p₁ x₁;
+                            have v₂ := Zaitsev.condDensShift τ F₂ p₂ x₂;
+                            ∀ (z : ℝ), 10 * σ ≤ z → z ≤ c₁₃ * σ ^ 2 / ((↑d + 1) * τ) → (∫ (u : ℝ) in Set.Ioi (z + nuf (5 * z / 4)), v₁ u < ∫ (y : ℝ) in Set.Ioi z, v₂ y ∧ ∫ (y : ℝ) in Set.Ioi z, v₂ y < ∫ (u : ℝ) in Set.Ioi (z - nuf z), v₁ u) ∧ (∫ (u : ℝ) in Set.Iic (-z - nuf (5 * z / 4)), v₁ u < ∫ (y : ℝ) in Set.Iic (-z), v₂ y ∧ ∫ (y : ℝ) in Set.Iic (-z), v₂ y < ∫ (u : ℝ) in Set.Iic (-z + nuf z), v₁ u) ∧ nuf z ≤ z / 4 -- hash 2581032529
+Zaitsev.lemma_5_1 : ∀ (N m r s : ℕ), 1 ≤ m → m = (2 * s + 1) * 2 ^ r → m ≤ 2 ^ N → ∃ γ, (∀ (n : ℕ), 0 ≤ γ n ∧ γ n ≤ 1) ∧ ∀ (d : ℕ) (x : ℕ → Zaitsev.Vec d), Zaitsev.partialSum x m = (↑m / 2 ^ N) • Zaitsev.partialSum x (2 ^ N) + ∑ n ∈ Finset.Ioc r N, γ n • Zaitsev.blockDiff x n (Zaitsev.lIdx n m) -- hash 3904545361
+Zaitsev.lemma_6_1 : ∀ (d : ℕ) (a : ℝ) (PX PK : MeasureTheory.Measure (Zaitsev.Vec d)), 0 < a → a < 1 → MeasureTheory.IsProbabilityMeasure PX → MeasureTheory.IsProbabilityMeasure PK → Zaitsev.HasMeanZero PX → Zaitsev.HasMeanZero PK → Zaitsev.Mom3Finite PX → Zaitsev.Mom3Finite PK → (∀ (i j : Fin d), ∫ (x : Zaitsev.Vec d), x i * x j ∂PK = (1 - a) * ∫ (x : Zaitsev.Vec d), x i * x j ∂PX) → MeasureTheory.Measure.map (fun x => -x) PK = PK → Zaitsev.SameMom123 (Zaitsev.Wlaw a PX PK) PX -- hash 74093733
+Zaitsev.lemma_6_2 : ∀ (H : Zaitsev.SmoothH),
+  ∃ c₁ c₂ c₃ c₄ c₅ c₆ c₇ c₈ c₉ c₁₀,
+    0 < c₁ ∧
+      0 < c₂ ∧
+        0 < c₃ ∧
+          c₃ < 1 ∧
+            0 < c₄ ∧
+              0 < c₅ ∧
+                0 < c₆ ∧
+                  0 < c₇ ∧
+                    0 < c₈ ∧
+                      c₈ < 1 ∧
+                        0 < c₉ ∧
+                          0 < c₁₀ ∧
+                            have Hh := fun h t => Zaitsev.charFunV (Zaitsev.conj (Zaitsev.Klaw H 1) fun x => h) fun x => t;
+                            have Hsh := fun h t => Zaitsev.charFunV (Zaitsev.conj (Zaitsev.Hstar H) h) t;
+                            (∀ (h t : ℝ), |h| ≤ c₁ → c₂ ≤ |t| → ‖Hh h t‖ ≤ c₃) ∧ (∀ (h t : ℝ), |h| ≤ c₁ → |t| ≤ c₂ → ‖Hh h t‖ ≤ Real.exp (-(t ^ 2 / 6))) ∧ (∀ (h : ℝ), |h| ≤ 1 → ∫⁻ (t : ℝ), ‖Hh h t‖ₑ ≤ ENNReal.ofReal c₄ ∧ ∫⁻ (t : ℝ), ENNReal.ofReal (t ^ 2) * ‖Hh h t‖ₑ ≤ ENNReal.ofReal c₅) ∧ (∀ (h t : Zaitsev.Vec 2), Zaitsev.enorm2 h ≤ c₆ → c₇ ≤ ‖t‖ → ‖Hsh h t‖ ≤ c₈) ∧ (∀ (h t : Zaitsev.Vec 2), Zaitsev.enorm2 h ≤ c₆ → ‖t‖ ≤ c₇ → ‖Hsh h t‖ ≤ Real.exp (-(Zaitsev.enorm2 t ^ 2 / 3))) ∧ ∀ (h : Zaitsev.Vec 2), Zaitsev.enorm2 h ≤ 1 → ∫⁻ (t : Zaitsev.Vec 2), ‖Hsh h t‖ₑ ≤ ENNReal.ofReal c₉ ∧ ∫⁻ (t : Zaitsev.Vec 2), ENNReal.ofReal (Zaitsev.enorm2 t ^ 2) * ‖Hsh h t‖ₑ ≤ ENNReal.ofReal c₁₀ -- hash 131963819
+Zaitsev.lemma_6_5 : ∀ (H : Zaitsev.SmoothH),
+  ∃ c₁₈ c₁₉ c₂₀ c₂₁ c₂₂ c₂₃,
+    0 < c₁₈ ∧
+      0 < c₁₉ ∧
+        0 < c₂₀ ∧
+          0 < c₂₁ ∧
+            0 < c₂₂ ∧
+              0 < c₂₃ ∧
+                ∀ (d N : ℕ) (τ : ℝ) (F : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+                  1 ≤ d →
+                    1 ≤ N →
+                      1 ≤ τ →
+                        (∀ (k : ℕ), Zaitsev.StdSummand d τ (F k)) →
+                          ∀ (SF SG : Zaitsev.CDFSystem d),
+                            Zaitsev.IsCDFSystem N (Zaitsev.piLaws N fun k => Zaitsev.Psi H (F k)) SF →
+                              Zaitsev.IsCDFSystem N (Zaitsev.piLaws N fun x => Zaitsev.stdGauss d) SG →
+                                ∀ᵐ (y : Fin (2 ^ N) → Zaitsev.Vec d) ∂Zaitsev.piLaws N fun x => Zaitsev.stdGauss d,
+                                  have X := Zaitsev.schemeX SG SF N (Zaitsev.ext0 y);
+                                  have Y := Zaitsev.ext0 y;
+                                  have dt := ↑d ^ (3 / 2) * τ;
+                                  (dt ≤ c₁₈ * 2 ^ (↑N / 2) → ‖Zaitsev.blockSum X N 0‖ ≤ c₂₀ * 2 ^ N / dt → ‖Zaitsev.blockSum X N 0 - Zaitsev.blockSum Y N 0‖ ≤ c₁₉ * dt * (1 + 2 ^ (-↑N) * ‖Zaitsev.blockSum X N 0‖ ^ 2)) ∧ ∀ (n k : ℕ), 1 ≤ n → n ≤ N → k < 2 ^ (N - n) → dt ≤ c₂₁ * 2 ^ (↑n / 2) → max ‖Zaitsev.blockSum X n k‖ ‖Zaitsev.blockDiff X n k‖ ≤ c₂₃ * 2 ^ n / dt → ‖Zaitsev.blockDiff X n k - Zaitsev.blockDiff Y n k‖ ≤ c₂₂ * dt * (1 + 2 ^ (-↑n) * max (‖Zaitsev.blockSum X n k‖ ^ 2) (‖Zaitsev.blockDiff X n k‖ ^ 2)) -- hash 293131943
+Zaitsev.lemma_7_2 : ∀ (H : Zaitsev.SmoothH),
+  ∃ c₄₃ c₄₄ c₄₅ c₄₆ c₄₇ c₄₈,
+    0 < c₄₃ ∧
+      0 < c₄₄ ∧
+        0 < c₄₅ ∧
+          0 < c₄₆ ∧
+            0 < c₄₇ ∧
+              0 < c₄₈ ∧
+                ∀ (d N p : ℕ) (τ : ℝ) (F E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+                  1 ≤ d →
+                    1 ≤ p →
+                      p ≤ N →
+                        1 ≤ τ →
+                          (∀ (k : ℕ), Zaitsev.StdSummand d τ (F k)) →
+                            (∀ (k : ℕ), Zaitsev.ClassA d τ (E k) ∧ Zaitsev.SameMom123 (F k) (E k)) →
+                              have src := fun k => Zaitsev.Psi H (E k);
+                              have tgt := fun k => if k % 2 ^ p = 0 then Zaitsev.Psi H (E k) else F k;
+                              ∀ (SF SG : Zaitsev.CDFSystem d),
+                                Zaitsev.IsCDFSystem N (Zaitsev.piLaws N tgt) SF →
+                                  Zaitsev.IsCDFSystem N (Zaitsev.piLaws N src) SG →
+                                    ∀ᵐ (y : Fin (2 ^ N) → Zaitsev.Vec d) ∂Zaitsev.piLaws N src,
+                                      have X := Zaitsev.schemeX SG SF N (Zaitsev.ext0 y);
+                                      have Y := Zaitsev.ext0 y;
+                                      have dt := ↑d ^ (3 / 2) * τ;
+                                      (∀ (n k : ℕ), 1 ≤ n → n ≤ N → k < 2 ^ (N - n) → τ ^ 2 * ↑d ^ 3 * ↑p / 2 ^ (↑n - ↑p) ≤ c₄₃ → max (max ‖Zaitsev.blockSum X n k‖ ‖Zaitsev.blockSum Y n k‖) ‖Zaitsev.blockDiff X n k‖ ≤ c₄₅ * 2 ^ n / dt → ‖Zaitsev.blockDiff X n k - Zaitsev.blockDiff Y n k‖ ≤ c₄₄ * ↑d ^ 2 * τ ^ 2 / 2 ^ (↑n / 2) * (1 + 2 ^ (-(3 * ↑n / 2)) * max (‖Zaitsev.blockSum X n k‖ ^ 3) (‖Zaitsev.blockDiff X n k‖ ^ 3)) + ‖Zaitsev.blockSum X n k - Zaitsev.blockSum Y n k‖ / 8) ∧ (τ ^ 2 * ↑d ^ 3 * ↑p / 2 ^ (↑N - ↑p) ≤ c₄₆ → ‖Zaitsev.blockSum X N 0‖ ≤ c₄₈ * 2 ^ N / dt → ‖Zaitsev.blockSum X N 0 - Zaitsev.blockSum Y N 0‖ ≤ c₄₇ * ↑d ^ 2 * τ ^ 2 * 2 ^ (-(↑N / 2)) * (1 + 2 ^ (-(3 * ↑N / 2)) * ‖Zaitsev.blockSum X N 0‖ ^ 3)) -- hash 2356686834
+Zaitsev.lemma_8_1 : ∀ (H : Zaitsev.SmoothH) (v : ℝ),
+  5 / 8 ≤ v →
+    v < 2 / 3 →
+      ∃ ab,
+        0 < ab ∧
+          ∀ (a₁ a₂ : ℝ),
+            0 < a₁ →
+              a₁ ≤ ab →
+                0 < a₂ →
+                  a₂ ≤ ab →
+                    a₂ ≤ a₁ ^ 2 →
+                      ∀ (d : ℕ) (τ lam : ℝ) (F E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+                        Zaitsev.Sec8Hyp d τ lam F E →
+                          ∀ (D : Zaitsev.S8Data d),
+                            D.p = Zaitsev.sec8p v a₁ lam τ d →
+                              D.N = Zaitsev.sec8M a₂ τ d D.p + D.K * D.p →
+                                1 ≤ D.K →
+                                  D.Valid H F E →
+                                    have P := { v := v, a₁ := a₁, a₂ := a₂, lam := lam, τ := τ };
+                                    have src := Zaitsev.piLaws D.N fun k => Zaitsev.Psi H (E k);
+                                    ∀ (j : ℕ), 1 ≤ j → j ≤ 2 ^ D.N → (∀ᵐ (y : Fin (2 ^ D.N) → Zaitsev.Vec d) ∂src, D.deltaN (Zaitsev.ext0 y) j + D.rhoN P (Zaitsev.ext0 y) j ≤ D.deltaNp (Zaitsev.ext0 y) j + D.rhoNp P (Zaitsev.ext0 y) j + D.gammaN P (Zaitsev.ext0 y) j) ∧ ∀ (ε : ℝ), 0 < ε → ∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * (D.deltaN (Zaitsev.ext0 y) j + D.rhoN P (Zaitsev.ext0 y) j))) ∂src ≤ (∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * (D.deltaNp (Zaitsev.ext0 y) j + D.rhoNp P (Zaitsev.ext0 y) j))) ∂src) * ∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * D.gammaN P (Zaitsev.ext0 y) j)) ∂src -- hash 3524234095
+Zaitsev.lemma_8_2 : ∀ (H : Zaitsev.SmoothH) (v : ℝ),
+  5 / 8 ≤ v →
+    v < 2 / 3 →
+      ∃ ab,
+        0 < ab ∧
+          ∀ (a₁ a₂ : ℝ),
+            0 < a₁ →
+              a₁ ≤ ab →
+                0 < a₂ →
+                  a₂ ≤ ab →
+                    a₂ ≤ a₁ ^ 2 →
+                      ∃ a₃,
+                        0 < a₃ ∧
+                          ∀ (d : ℕ) (τ lam : ℝ) (F E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+                            Zaitsev.Sec8Hyp d τ lam F E →
+                              ∀ (D : Zaitsev.S8Data d),
+                                D.p = Zaitsev.sec8p v a₁ lam τ d →
+                                  D.N = Zaitsev.sec8M a₂ τ d D.p + D.K * D.p →
+                                    1 ≤ D.K →
+                                      D.Valid H F E →
+                                        have P := { v := v, a₁ := a₁, a₂ := a₂, lam := lam, τ := τ };
+                                        have ε := a₁ ^ 2 / (512 * lam * ↑d ^ 3 * τ ^ 2);
+                                        ∀ (j : ℕ), 1 ≤ j → j ≤ 2 ^ D.N → (∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * D.gammaN P (Zaitsev.ext0 y) j)) ∂Zaitsev.piLaws D.N fun k => Zaitsev.Psi H (E k)) ≤ ENNReal.ofReal (Real.exp (a₃ * ↑D.p * (lam * ↑d ^ (3 / 2) * τ) ^ (1 / v))) -- hash 3346516615
+Zaitsev.lemma_8_3 : ∀ (H : Zaitsev.SmoothH) (v : ℝ),
+  5 / 8 ≤ v →
+    v < 2 / 3 →
+      ∃ ab,
+        0 < ab ∧
+          ∀ (a₁ a₂ : ℝ),
+            0 < a₁ →
+              a₁ ≤ ab →
+                0 < a₂ →
+                  a₂ ≤ ab →
+                    a₂ ≤ a₁ ^ 2 →
+                      ∃ a₄,
+                        0 < a₄ ∧
+                          ∀ (d : ℕ) (τ lam : ℝ) (F E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)),
+                            Zaitsev.Sec8Hyp d τ lam F E →
+                              ∀ (D : Zaitsev.S8Data d),
+                                D.p = Zaitsev.sec8p v a₁ lam τ d →
+                                  D.N = Zaitsev.sec8M a₂ τ d D.p →
+                                    D.K = 0 →
+                                      D.Valid H F E →
+                                        have P := { v := v, a₁ := a₁, a₂ := a₂, lam := lam, τ := τ };
+                                        have ε := a₁ ^ 2 / (512 * lam * ↑d ^ 3 * τ ^ 2);
+                                        ∀ (j : ℕ), 1 ≤ j → j ≤ 2 ^ D.N → (∫⁻ (y : Fin (2 ^ D.N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (ε * (D.rhoN P (Zaitsev.ext0 y) j + D.deltaN (Zaitsev.ext0 y) j))) ∂Zaitsev.piLaws D.N fun k => Zaitsev.Psi H (E k)) ≤ ENNReal.ofReal (Real.exp (a₄ * ↑D.p * (lam * ↑d ^ (3 / 2) * τ) ^ (1 / v))) -- hash 1818002020
+Zaitsev.lemma_9_2 : ∃ c₆₉ c₇₀, 1 ≤ c₆₉ ∧ 1 ≤ c₇₀ ∧ ∀ (d : ℕ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ d → Zaitsev.StdSummand d 1 F → ∃ G, MeasureTheory.IsProbabilityMeasure G ∧ Zaitsev.SameMom123 F G ∧ (∀ᵐ (x : Zaitsev.Vec d) ∂G, ‖x‖ ≤ c₆₉ * (1 + Real.log ↑d)) ∧ Zaitsev.ClassA d c₇₀ G -- hash 3907266874
+Zaitsev.lemma_9_3 : ∀ (γ : ℝ), 0 < γ → γ < 1 → MeasureTheory.IsProbabilityMeasure (Zaitsev.yurinskiiLaw γ) ∧ ∫ (x : ℝ), x ∂Zaitsev.yurinskiiLaw γ = 0 ∧ ∫ (x : ℝ), x ^ 2 ∂Zaitsev.yurinskiiLaw γ = γ ∧ ∫ (x : ℝ), x ^ 3 ∂Zaitsev.yurinskiiLaw γ = 1 -- hash 3138018954
+Zaitsev.remark_1_7 : ∀ (d : ℕ) (F : MeasureTheory.Measure (Zaitsev.Vec d)), MeasureTheory.IsProbabilityMeasure F → Zaitsev.Mom3Finite F → MeasureTheory.Measure.map (fun x => -x) F = F → ∀ (i j l : Fin d), ∫ (x : Zaitsev.Vec d), x i * x j * x l ∂F = 0 -- hash 2239775323
+Zaitsev.remark_2_3 : ∀ (d : ℕ) (τ : ℝ) (F₁ F₂ : MeasureTheory.Measure (Zaitsev.Vec d)), Zaitsev.ClassA d τ F₁ → Zaitsev.ClassA d τ F₂ → Zaitsev.SameMom123 F₁ F₂ → Zaitsev.PairR d τ 0 F₁ F₂ -- hash 649826717
+Zaitsev.remark_2_9 : ∀ (m d : ℕ) (τ : ℝ), 0 ≤ τ ∨ 0 < m → ∀ (F G : Fin m → MeasureTheory.Measure (Zaitsev.Vec d)), ((∀ (i : Fin m), Zaitsev.ClassA d τ (F i)) → Zaitsev.ClassA (m * d) τ (Zaitsev.piLaw F)) ∧ ((∀ (i : Fin m), Zaitsev.PairR d τ 0 (F i) (G i)) → Zaitsev.PairR (m * d) τ 0 (Zaitsev.piLaw F) (Zaitsev.piLaw G)) -- hash 3822312973
+Zaitsev.remark_5_4 : ∀ (n m : ℕ), 1 ≤ m → Zaitsev.lIdx n m * 2 ^ n < m ∧ m ≤ (Zaitsev.lIdx n m + 1) * 2 ^ n -- hash 3316974697
+Zaitsev.remark_7_1 : ∀ (H : Zaitsev.SmoothH) (d : ℕ) (F E : MeasureTheory.Measure (Zaitsev.Vec d)), MeasureTheory.IsProbabilityMeasure F → MeasureTheory.IsProbabilityMeasure E → Zaitsev.HasMeanZero F → Zaitsev.HasCovId F → Zaitsev.SameMom123 F E → Zaitsev.SameMom123 F (Zaitsev.Psi H E) -- hash 3387317179
+Zaitsev.thm_1_3 : ∀ (α : ℝ), 0 < α → ∃ c₁ c₂, 0 < c₁ ∧ 0 < c₂ ∧ ∀ (d n : ℕ) (τ : ℝ) (F : Fin n → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ d → 1 ≤ τ → (∀ (k : Fin n), Zaitsev.StdSummand d τ (F k)) → ∃ μ, MeasureTheory.IsProbabilityMeasure μ ∧ MeasureTheory.Measure.map Prod.fst μ = MeasureTheory.Measure.pi F ∧ (MeasureTheory.Measure.map Prod.snd μ = MeasureTheory.Measure.pi fun x => Zaitsev.stdGauss d) ∧ ∫⁻ (q : (Fin n → Zaitsev.Vec d) × (Fin n → Zaitsev.Vec d)), ENNReal.ofReal (Real.exp (c₁ * Zaitsev.Delta q.1 q.2 / (τ * ↑d ^ 3 * Zaitsev.Lg ↑d))) ∂μ ≤ ENNReal.ofReal (Real.exp (c₂ * ↑d ^ (9 / 4 + α) * Zaitsev.Lg (↑n / τ ^ 2))) -- hash 1678117492
+Zaitsev.thm_1_5 : ∀ (α : ℝ), 0 < α → ∃ c₃ c₄, 0 < c₃ ∧ 0 < c₄ ∧ ∀ (d n : ℕ) (τ lam : ℝ) (F E : Fin n → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ d → 1 ≤ τ → 1 ≤ lam → (∀ (k : Fin n), Zaitsev.StdSummand d τ (F k)) → (∀ (k : Fin n), Zaitsev.ClassA d τ (E k) ∧ Zaitsev.SameMom123 (F k) (E k) ∧ ∀ᵐ (x : Zaitsev.Vec d) ∂E k, ‖x‖ ≤ lam) → ∃ μ, MeasureTheory.IsProbabilityMeasure μ ∧ MeasureTheory.Measure.map Prod.fst μ = MeasureTheory.Measure.pi F ∧ (MeasureTheory.Measure.map Prod.snd μ = MeasureTheory.Measure.pi fun x => Zaitsev.stdGauss d) ∧ ∫⁻ (q : (Fin n → Zaitsev.Vec d) × (Fin n → Zaitsev.Vec d)), ENNReal.ofReal (Real.exp (c₃ * Zaitsev.Delta q.1 q.2 / (lam * ↑d ^ 3 * τ ^ 2))) ∂μ ≤ ENNReal.ofReal (Real.exp (c₄ * (lam * ↑d ^ (3 / 2) * τ) ^ (3 / 2 + α) * Zaitsev.Lg ↑n)) -- hash 4099824265
+Zaitsev.thm_1_6 : ∀ (α : ℝ), 0 < α → ∃ c₅ c₆, 0 < c₅ ∧ 0 < c₆ ∧ ∀ (d n : ℕ) (τ : ℝ) (F : Fin n → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ d → 1 ≤ τ → (∀ (k : Fin n), Zaitsev.StdSummand d τ (F k)) → (∀ (k : Fin n) (i j l : Fin d), ∫ (x : Zaitsev.Vec d), x i * x j * x l ∂F k = 0) → ∃ μ, MeasureTheory.IsProbabilityMeasure μ ∧ MeasureTheory.Measure.map Prod.fst μ = MeasureTheory.Measure.pi F ∧ (MeasureTheory.Measure.map Prod.snd μ = MeasureTheory.Measure.pi fun x => Zaitsev.stdGauss d) ∧ ∫⁻ (q : (Fin n → Zaitsev.Vec d) × (Fin n → Zaitsev.Vec d)), ENNReal.ofReal (Real.exp (c₅ * Zaitsev.Delta q.1 q.2 / (↑d ^ 3 * τ))) ∂μ ≤ ENNReal.ofReal (Real.exp (c₆ * ↑d ^ (9 / 4 + α) * Zaitsev.Lg (↑n / τ ^ 2))) -- hash 3165303158
+Zaitsev.thm_6_4 : ∀ (H : Zaitsev.SmoothH), ∃ c₁₆ c₁₇, 0 < c₁₆ ∧ 0 < c₁₇ ∧ ∀ (d N : ℕ) (τ : ℝ) (F : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ d → 1 ≤ N → 1 ≤ τ → (∀ (k : ℕ), Zaitsev.StdSummand d τ (F k)) → ∀ (SF SG : Zaitsev.CDFSystem d), Zaitsev.IsCDFSystem N (Zaitsev.piLaws N fun k => Zaitsev.Psi H (F k)) SF → Zaitsev.IsCDFSystem N (Zaitsev.piLaws N fun x => Zaitsev.stdGauss d) SG → (∫⁻ (y : Fin (2 ^ N) → Zaitsev.Vec d), ENNReal.ofReal (Real.exp (c₁₆ * Zaitsev.Delta (Zaitsev.schemeMap SG SF N y) y / (↑d ^ (3 / 2) * τ))) ∂Zaitsev.piLaws N fun x => Zaitsev.stdGauss d) ≤ ENNReal.ofReal (Real.exp (c₁₇ * ↑N * Zaitsev.Lg ↑d)) -- hash 1991185233
+Zaitsev.thm_9_1 : ∀ (α : ℝ), 0 < α → ∃ c₇ c₈, 0 < c₇ ∧ 0 < c₈ ∧ ∀ (d N M : ℕ) (τ₁ τ₂ τ₃ lam : ℝ) (F : Fin (2 ^ N) → MeasureTheory.Measure (Zaitsev.Vec d)) (E : ℕ → MeasureTheory.Measure (Zaitsev.Vec d)), 1 ≤ d → 1 ≤ τ₂ → τ₂ ≤ τ₁ → τ₂ ≤ τ₃ → 1 ≤ lam → (∀ (k : Fin (2 ^ N)), Zaitsev.StdSummand d τ₁ (F k)) → τ₁ ^ 2 / τ₂ ^ 2 ≤ 2 ^ N → M ≤ N → τ₁ ^ 2 ≤ 2 ^ M * τ₂ ^ 2 → 2 ^ M * τ₂ ^ 2 < 2 * τ₁ ^ 2 → (∀ m < 2 ^ (N - M), Zaitsev.ClassA d τ₃ (E m) ∧ (∀ᵐ (x : Zaitsev.Vec d) ∂E m, ‖x‖ ≤ lam) ∧ Zaitsev.SameMom123 (MeasureTheory.Measure.map (fun x => 2 ^ (-(↑M / 2)) • Zaitsev.blockSum (Zaitsev.ext0 x) M m) (MeasureTheory.Measure.pi F)) (E m)) → ∃ μ, MeasureTheory.IsProbabilityMeasure μ ∧ MeasureTheory.Measure.map Prod.fst μ = MeasureTheory.Measure.pi F ∧ (MeasureTheory.Measure.map Prod.snd μ = MeasureTheory.Measure.pi fun x => Zaitsev.stdGauss d) ∧ ∫⁻ (q : (Fin (2 ^ N) → Zaitsev.Vec d) × (Fin (2 ^ N) → Zaitsev.Vec d)), ENNReal.ofReal (Real.exp (c₇ * τ₂ * Zaitsev.Delta q.1 q.2 / (lam * ↑d ^ 3 * τ₁ * τ₃ ^ 2))) ∂μ ≤ ENNReal.ofReal (Real.exp (c₈ * (lam * ↑d ^ (3 / 2) * τ₃) ^ (3 / 2 + α) * Zaitsev.Lg (2 ^ N * τ₂ ^ 2 / τ₁ ^ 2))) -- hash 1162511450

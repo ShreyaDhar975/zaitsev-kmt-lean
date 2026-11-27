@@ -1,0 +1,976 @@
+Siberian Mathematical Journal, Vol. 37, No. 4, 1996 
+ESTIMATES FOR THE QUANTILES OF SMOOTH 
+CONDITIONAL DISTRIBUTIONS AND THE 
+MULTIDIMENSIONAL INVARIANCE PRINCIPLEt) 
+A. Yu. ZaTtsev UDC 519.21 
+Introduction 
+Below we need some notations: The expression z E R d (C a) means that z = (z],..., Zd) = zlel + 
+9 .. + Zded, where zj E R 1 (C 1) and ej are basis vectors. The inner product of vectors z, 9 E R ~ (Ca) is 
+denoted by (z,y) = ZlYl -~-'"-I-XdYd. For z 6 R d (Ca), we use the Euclidean norm [[z[[ = (z,z) 1/2 and 
+the maximum norm [z[ = maxl_<i_<t [zj[. Given b > 0, we put log + b = max{1,1og b}. We denote the 
+distribution and the corresponding covariance operator of a random vector ~ E R g by .Z(~) and coy 
+(or coy F if F = .Z(~)). The symbol I stands for the identity operator. The formulas are numbered 
+in each section separately. Referring to a formula in another section, we additionally indicate the 
+number of the section. For instance, (1.2) stands for formula (2) of w 1. 
+In the article [1], the author defined the classes ~r of d-dimensional probability distributions 
+which depend on a parameter r _> 0. The class .~'d(r) comprises d-dimensional distributions F for 
+which the function P 
+= z) = log / e(~,z)S{dx} o) (1) t/ 
+Rd 
+is defined and analytic for I1*11  < 1, e Ca, and 
+dud2,~o(z)l < Ilullr(Dv, v) (2) 
+for all u, v E R d and Ilzllr < 1, where D =cov F and d,, is the derivative of ~o in the direction u. 
+In w 1, we consider some properties of the classes rid(r). 
+sThe aim of the present article is to obtain estimates for the quantiles of smooth conditional 
+distributions of random vectors with distributions in ~Srd(r). Such estimates can be considered as 
+the first part of the proof of Theorem 1 (see below) on the rate of approximation in the invariance 
+principle. The main results of the article are given in Lemmas 8.1 and 8.2. 
+The rate of approximation in the invariance principle was studied by many authors (see, for 
+instance, [2-6]). In 1975, Koml6s, Major, and Tusns (KMT), Hungarian mathematicians, worked 
+out a new method of dyadic approximation [7, 8]. Using this method, they obtained an exhaustive (in 
+a sense) solution to the problem in the case of independent identically distributed random variables. 
+A. I. Sakhanenko [9] essentially improved the results of [7,8] and generalized them to the case of 
+nonidentically distributed random variables. 
+The first attempts to generalize the KMT results to the multidimensional case were only a partial 
+success (see [10-14]). Recently, U. Einmahl [15] obtained multidimensional analogs of the KMT results 
+which are close to optimal. However, his estimates (established in the general case for vectors with 
+finite exponential moments) involved an unnecessary logarithmic factor. Theorem 1 (announced in [16] 
+and published in the preprint [17]) improves U. Einmahl's result [15] and yields a multidimensional 
+analog of the KMT result. 
+?) The research is financially supported by the Alexander yon Humbolt Foundation, the Russian Foundation for 
+Basic Research (Grant 93-11-01454), the INTAS (Grant 93-1585), and the International Science Foundation 
+(Grant R3600). 
+St. Petersburg. Translated from Sibirski~ Matema~icheskK Zhurnal, Vol. 37, No. 4, pp. 807-831, July-August, 
+1996. Original article submitted February 12, 1996. 
+706 0037-4466/96/3704-0706 $15.00 (~) 1996 Plenum Publishing Corporation 
+
+=====PAGE=====
+Theorem 1. Suppose that r >_ 1, cr > O, and ~1,... ,~n are random vectors with distributions 
+-~(~k) E .old(r), E~k = 0, cov~k = I, k = 1,..., n. Then it is possible to construct a probability space 
+and a sequence of independent Gaussian random vectors Y1,..., Y,, such that EYk = O, coy Yk = I, 
+..~(Xk) = .Z'(~},), k = 1,...,n, and 
+exp(c ( )dm+" Eexp \ rd31og +d J -< l~ (3) 
+where c1(~) and c2(a) are positive quantities depending only on a, and 
+A(X, Y) = max Xi - Y~ 
+l_<k<n iffil 
+(4) 
+Corollary 1. Under the conditions of Theorem 1, the following inequality is valid for all z > 0: 
+- cl(~) +z <exp - rdSlog +d " (5) 
+Corollary 1 provides a more customary version of the KMT results. It can be derived easily from 
+Theorem 1 on using Chebyshev's inequality. However, Theorem 1 is a more compact and natural 
+assertion than Corollary 1, since inequality (3) includes no additional parameter z. Observe that the 
+approach connected with obtaining estimates for exponential moments rather than analogs of inequal- 
+ity (5) was earlier used by A. I. Sakhanenko [9]. His main result was also stated in terms of some 
+parameter involved in the condition imposed on the distribution of summands. In the particular case 
+when d = 1 and all summands have a common variance, Theorem 1 and the main result of [9] are 
+equivalent. Observe that U. Einmahl [15] considered multidimensional vectors with covariance oper- 
+ators I satisfying some multidimensional analogs of Sakhanenko's conditions. Theorem 1 essentially 
+strengthens and improves U. Einmahl's result, since the denominator of the fraction on the left-hand 
+side of (3) lacks the factor log + n (which is present in the analog of Theorem 1 of [151). Moreover, 
+in [15], the dependence of the constants on the dimension was not examined. 
+If a random vector ~ has finite exponential moments Ee(M) < oo for h E V, where V C R d is 
+some neighborhood of the origin, then F = .s E .r where c(F) is a quantity depending 
+only on F. Therefore, Theorem 1 can be considered as a generalization and improvement of the KMT 
+result [7,8]. Einmahl has also proven an analog of Theorem 1 (see [15, Theorem 10]), but only for 
+sufficiently smooth distributions .~(~). 
+The proof of Theorem 1 consists of several steps of which many are close to the corresponding 
+steps in the proofs of the main results of [7-9, 15]. In the present article, we expose the first part of 
+the proof which consists in proving estimates for the quantiles of smooth conditional distributions of 
+vectors with distributions in .~r 
+In w 1, we introduce necessary notation and state auxiliary results. In particular (see (1.4) 
+and (1.5)), we define the classes ~d(r,e) C .r x .eld(r) of pairs of distributions with close cu- 
+mulants of the second and third orders and discuss the properties of the classes .~r and .~d(r, e). 
+Also, we introduce the classes .zcg*(r, 6, p) C ~r of distributions that satisfy some smoothness 
+conditions guaranteeing existence of smooth densities (see (1.24) and (1.25)). 
+It is well known (see [1]) that if the eigenvalues of the covariance operator of a distribution F E 
+.r essentially exceed r" then the distribution is close to the corresponding Gaussian law. The 
+parameter r can be used for quantitatively estimating this closeness (see [1, inequalities (1.3)-(1.5)1). 
+In w 2, we obtain uniform estimates for the closeness of densities in the central limit theorem (CLT) 
+for smooth distributions in ~r In w 3, we prove a more precise estimate for the closeness of the 
+densities of smooth distributions in .~d(r, e). Better estimates are obtained due to the additional 
+information on the closeness of cumulants. 
+707 
+
+=====PAGE=====
+In w 4, we use the results of w 2 to obtain a nonuniform estimate for large deviations in the local 
+CLT for smooth distributions in ~r (see (4.2)). Moreover, we prove that if x e R d belongs to 
+some set separated from zero and infinity then the derivative of the logarithm of the density in the 
+direction of z is negative at z. Also, we give an estimate for this derivative (see (4.3)). In w 5, the 
+results of w 3 are used for proving a nonuniform estimate for the closeness of the densities of smooth 
+distributions in .~'d(r, e) (see (5.10)). If e is small then inequality (5.10) yields a more exact estimate 
+than inequality (4.2) of w 4. 
+In w 6, using the results w 4, we obtain a nonuniform estimate for large deviations in the local CLT 
+for the conditional distributions of the last coordinates of vectors with smooth distributions in .r 
+provided that the first d- 1 coordinates are fixed (see (6.4)). Similarly, in w 7, we use the results of w 5 
+to prove a nonuniform estimate for the closeness of the conditional densities of smooth distributions 
+in .~d(r, 0) (see (7.5)). Moreover, applying (4.3), we obtain an analog of (4.3) for conditional densities 
+(see (7.6)). 
+In w 4-w 7, we constantly use the fact that the conjugate distributions (defined in w 1, called some- 
+times Cram~r transformations, and often used for estimating the probabilities of large deviations) 
+satisfy the conditions of the preceding results. For example, in w 5 and 7, we use the fact that if 
+(F1,F2) E .~d(r,e) then the pairs of conjugate distributions belong to .~d(~,g) (with other values 
+of the parameters, see Lemma 1.4, Item (b)). For proving Lemma 7.1, it is very important that 
+Lemma 5.1 is proven not only for e = 0, since the coincidence of the second and third cumulants of 
+the distributions (F1, F2) E ~'d(r, 0) fails to imply the coincidence of the corresponding cumulants of 
+the conjugate distributions. 
+In w 8, we use the results of w 6 and w 7 to obtain the corresponding estimates for the quantiles 
+of conditional distributions. As usual, we will prove more exact estimates than in the CLT for 
+F 9 .r in Lemma 8.1 (see Lemma 8.2, where the pairs of smooth distributions (F1, F2) 9 ~'d(r, 0) 
+are considered). In the proof of Lemma 8.2, we essentially use the estimates for the derivatives of 
+conditional densities. 
+Observe that the arguments of w 2, w 4, and w 6 are close to the corresponding arguments of [1, 13, 
+15, 18, 19]. 
+The scheme of the further proof of Theorem 1 (which is not exposed in the article) is very close to 
+that of the proof of the main result of A. I. Sakhanenko's article [9]. We first assume that Gaussian 
+vectors Y1,..., Yn, n = 2/v, have been already constructed and use the Rosenblatt quantile trans- 
+formation (see [15]) to construct independent vectors that are bounded with probability one, have 
+sufficiently smooth distributions, and possess the same moments of the first, second, and third orders 
+as the needed vectors X1,..., X~. The quantity A(X, Y) in the procedure is estimated by means of 
+Lemma 8.1. Afterwards, we construct the vectors X1,... ,X, in several steps. After each step the 
+number of the vectors X i which are not yet constructed decreases in 2 P times, where p is a suitably 
+chosen natural number. At each step, we start with the already-constructed vectors that are bounded 
+with probability one and have sufficiently smooth distributions and the required moments up to the 
+third order. Then we construct vectors such that only the first vector in each block of 2 p summands 
+has the same smooth distribution with bounded support. The other 2 p - 1 vectors have the needed 
+distributions -s These 2 p - 1 vectors are taken to be X 1 and are not involved in the next steps. 
+The coincidence of the third moments enables us to use more exact estimates for the closeness of the 
+quantiles of conditional distributions obtained in Lemma 8.2. Finally, the number of the vectors that 
+are not yet constructed turns out to be so small that the remaining vectors Xj are constructed at 
+once by means of the Rosenblatt transformation. 
+The possibility of applying Lemmas 8.1 and 8.2 in the proof of Theorem 1 ensues from the obvious 
+fact that the classes ~'d(r) are closed under convolution. The results of w 6-w 8 may be of interest not 
+only for sums of independent summands. It is clear that there are many examples of distributions 
+in ~d(r) that appear aside from studying convolutions. A close situation was considered by V. A. 
+Statulevi~ius [20] (see also [21]), who studied the probabilities of large deviations for distributions with 
+sufficiently slowly increasing cumulants. In the one-dimensional case his conditions are equivalent to 
+the condition F e ~r 
+Also, it is worth observing that the results of w 2-w 8 are proven for distributions in ~r and 
+708 
+
+=====PAGE=====
+~'d(r,e) with arbitrary covariance operators which, generally speaking, are not equal to ml, m = 
+1, 2,..., as in the proof of Theorem 1. Finally, unlike Theorem 1, in w 2-w 8 we do not suppose that 
+r > 1, leaving the parameter r _> 0 arbitrary in these sections. 
+The bulk of the research exposed in the present article was done in Bielefeld University. I would 
+like to thank Professor Friedrich Ghtze for his hospitality during my stay at Bielefeld. I am also 
+grateful to V. Bentkus, F. Ghtze, A. I. Sakhanenko, and B. A. Zalesskil for useful discussion. 
+w 1. Notations and Auxiliary Results 
+Let ~d be the set of all d-dimensional probability distributions defined on the a-field ~d of Borel 
+subsets of the Euclidean space R d. The symbols c, cl, c2,.., will stand for absolute positive constants. 
+The letter c may denote various constants whose values are inessential. The numbering of the constants 
+starts anew in each section. Below, 0 symbolizes various quantities not exceeding one in magnitude 
+and Ea denotes the distribution that is concentrated at a point a. We denote by if(t), t E R a, the 
+characteristic function of a distribution F E ~'a- The product of measures is understood to be their 
+convolution: FG = F 9 G. The notation r is used for the Gaussian distributions having the same 
+mean and covariance operator as the distribution F E ~d. 
+Given r > 0, F = s162 E Md(r), and h E R d, Ilhllr < 1, we define the conjugate distribution 
+T = F(h) by the relation "ff{dz} = (Ee(J"~))-le(h'")F{dz}. We denote by ~(h) the random vector 
+with .s = F(h) and by D(h) the covariance operator of ~(h). It is easy to verify that 
+E(~(h),u) = d,,~o(f,z)l==h for every u E R d, 
+(D(h)u,v) =d,d,,~o(F,z)l,=h for all u,v E R d, 
+(1) 
+(2) 
+where qo(F, z) is the function defined in (0.1). It is clear that F(0) = F. Of course, if a distribution F 
+has density p(.) then the distribution F(h) too has some density/~(-), 
+:(z) = (Ee(h'~))-le<h'x)p(z), z E R d. (3) 
+REMARK 1.1. The relation (F(hl))(h2) = F(hl + h2) holds for F E Md(r) and hi, h2 e R d with 
+Ilhlllr < 1/2 and IIh211 " _< 1/2. 
+Given 7, ~ > 0, denote by ~'d(r, ~) the collection of pairs of d-dimensional probability distributions 
+(F1, F2) such that Fk E agd(r), k = 1,2, and 
+- d.d.a2(0) l S  llullT(Dv, v), 
+Id g (0)- d g2(0)l _< 62(Dv, v) 
+(4) 
+(5) 
+for all u, v E R d, where D = D1 + D2, gk(z) = qo(Fk, z), and Dk =cov Fk, k = 1, 2. 
+Taking the relations F(0) = F, Dk(0) = Dt, and (2)into account, we easily see that if (F1, F2) E 
+~'d(r, ~), e < 1, then 
+(D1v, v) < 1 + ~2 ,,-, . 1 + e 2 - 1 ---~s (D2v, v) <_ I _'-'~(Dlv, v), 
+2 and consequently (Dr, v) < 1 - r v, v) (6) 
+for k = 1, 2 and every v E R d. 
+REMARK 1.2. If e = 0 then the relation (F1, F2) E .~'d(r, ~) means that the distributions F1, F2 E 
+aZC'd(r) have identical cumulants of the second and third orders. 
+The classes agd(r ) and ~'d(r, ~) possess some properties that are very convenient for applications. 
+Part of them is considered in [1, 22]. In particular, the following lemmas are valid: 
+709 
+
+=====PAGE=====
+Lemma 1.1 [1, Lemmas 2.1 and 3.1]. Suppose that r _> 0, F E .gOd(r), h E R d, Ilhllr < 1, 
+F = .L-"(~), D =cov ~, and D(h) =cov ~(h). Assume E~ = O. Denote by a z and aZ(h) the minima/ 
+eigenva/ues of the operators D and D(h). Then 
+(a) the following relations hold for all u, v E Rd: 
+(D(h)u,u) = (Du, u)(1 + OIIhllr ), 
+(D( h)u, v> = (Du, v) + OIIhllr(Du, u) ~/2 (Dv, v) Vz, 
+E(~(h),u) = (Oh, u> + ~Ollhllr(Ou, u)X/z(Oh, h)a/z, 
+logEe(h'o:l<Dh, h)(X+3Ollhl, r) 2 
+l (Dh, h> (l + 30[[h[[r) ; log Ee i(h'~) = - 
+(b) if [Ihllr < 1/2 then -if(h) E .egd(2r); 
+(c) there is an absolute constant c such that 
+(7) 
+(s) 
+(9) 
+(10) 
+(11) 
+(det D(h)) 1/2 = (det D) V2 exp(cOdllhllr), 
+a(h) = ~r exp(cOIIhllr). 
+Lemma 1.2 [1, Lemma 3.2]. Suppose that the conditions of Lemma 1.1 are satisfied. 
+for x EII = {z ~ Rd: 4.8ra-lllD-X/2xl[ < 1}, there is a parameter tt = it(x) E R d such that 
+(12) 
+(13) 
+Then, 
+E~(tt) = z, (14) 
+H]tiir < 1/2, (15) 
+~llhll ~ llD1/2hll ~ 2.411D-X/2xll, (16) 
+lID a/2 ~t - D -1/2xl[ < 2.88ra-lllD -1/2 xl[ 2, (17) 
+Eexp((,, h)- (x,h))= exp (-89 lO.080r~r-lllD-1/2zllS). (lS) 
+Lemma 1.3 [21, Lemma 1]. Let r > 0 and F E ~'d(r). Then the inequa/ity 
+2 dwdud~(F, z) I < 211wll~llullr<Dv, v> 
+holds for all ~, v, w ~ R d and z e c ~, Ilzll~ < 1/2. 
+Lemma 1.4 [21, Lemma 2]. Suppose that r,e > O, (F1,F2) E ~d(r,e), h E R d, Ilhllr < 1/2, 
+Fj = .s Dj = cov~i, and Dj(h) = cov~i(h), j = 1,2. Let E~I = E~2. Denote D = D1 + D2. 
+Then 
+(a) the following inequMities are va/id for all u, v E Rd: 
+[(Dx(h)u,u) - (D2(h)u,u)[ < 2(e + [[hllr)2(Du, u), 
+I(Dl(h)u,v)- <D2(h)u,v)l < 2(e + Ilhllr)2(Du, u)V2(Dv, v) 1/2, 
+IE(~l(h), u} - E(~2(h),u)[ < 2(e + Hhllr)2<Du, u)l/2(Dh, h> 1/2, 
+1 [logEe (h'el) -logEe<h'e~>l < ~(e + Ilhllr)2<Dh, h>, 
+1 [logEe i(h'6) - log Eei(h'eg[ < ~(e + [[hllr)2(Dh, h), 
+(b) (Fl(h),F2(h)) E ~'~(2r, 2(e + Ilhllr)). 
+(19) 
+(20) 
+(21) 
+(22) 
+(23) 
+710 
+
+=====PAGE=====
+Below we use the following classes of distributions which satisfy some special smoothness condi- 
+tions. Take r _> 0, 6 > 0, and p > 0. Denote by .r ~, p) the class of distributions F E ~'d(r) such 
+that the following inequalities hold for h E R d, ]]h][7 < 1, and all v E Rd: 
+r2d2 (24) 
+(2r) -d I?h(t)l dt < az(2r)d/2(de t D)l/2, 
+Plltllrd>__l 
+(D-Iv)v)1~2 (25) 
+(2;r) -d I(t, v)ffh(t)l dt < ~(21r)d/2(de t D)1/2, 
+p[ltllrd_>l 
+where Fh = F(h), D = cov F, and a 2 > 0 is the minimal eigenvalue of the operator D. 
+The condition F E ~/d*(7,/~, p) looks rather artificial. Nevertheless, it is trivially fulfilled for sums 
+of sufficiently many independent identically distributed summands with smooth distributions in .~/d(r). 
+w 2. A Uniform Estimate of the Closeness of Densities 
+for F E ~d(r) 
+Lemma 2.1. Given r >_ 0 and F E a/d(r), suppose that 
+(2vr) -d / IF(t)ldt~ 
+HTd_>I 
+vd3/2 
+a(2~r)d/2(det D)I/2' (1) 
+where D is the common covariance operator ofF and ~ = ~(F) and a 2 > 0 is the minimal eigenvalue 
+of the operator D. Let p(z) and q(x), z E R d, be the densities of the distributions F and ~. Then 
+there are absolute positive constants Cl and c2 such that 
+r sup ]p(x) - q(x)[ < (2) ~e~d - a(2~r)d/2(det D)I/2 
+if rd3/2/a < c2. Moreover, if we additionally assume that 
+(D-lv, v)ll 2 
+(2r) -d / I(t,v)-~(t)ldt <_ (2r)d/2(de tD)l/2 
+Iltllrd>_l 
+for some vGR d (3) 
+then 
+sup Id~p(x)l < 4(D-Iv'v)1/2 
+ze~d -- (27r)d12(detD)l/2" 
+PROOF. From the inversion formula for densities we obtain 
+(4) 
+lp(x)- q(x)l = (2~r) -a / e-i(t'=)(F(t)- ~(t))dt[, Rd 
+'dvp(X), - (2~r)-dl/ (t) v>e-i(t")F(t) d' I. 
+Ira 
+(5) 
+(0) 
+Denote 
+T1 = {t ~ Rd- 9 I1@" < d-l}, Tz = Rd\T~. (7) 
+711 
+
+=====PAGE=====
+Using (1.11), we find that for t E/'1 
+Iff(t)l = ]exp (-~(Dt, t)(1+ 3Olltll~'))___ exp (-~(Dt, t)(1- ~d))" (8) 
+Using the inequality 
+le ~' - e~l _< Iz, - ~21 max{le"l, le'~l} 
+(which can be easily verified for all za, z2 E C 1 ) and (8), we find that for t E T1 
+(9) 
+IF(t)- $(t)l < --~lltllr(Dt, t)exp (-l(Dt, t)(1- 3-~)) " (10) 
+It follows from (10) that for t E T1 
+rd3/2 IF(t)-$(t)l<c (7 exp (-~(Dt, t)(1-~-~)). (11) 
+The following equality holds for every nondegenerate covaxiance operator D: 
+/exp (-2(Dt, t) ) dt = (2r)d/2(detD)-l/2. 
+Rd 
+(12) 
+Taking (11) and (12) into account, we conclude that 
+(2~') -a f IF(t) - $(t)l 
+7"1 
+dt < crdS/2 a(2r)a/2(det D)I/2" (13) 
+Here we have used the obvious inequality (1 - 1/2d) 'i/2 > c. inequality 
+(27r) -d I~(t)ldt _< a(2r)a/2(detD)l/2 T2 
+Using (7) and (12), we obtain the 
+(14) 
+for c2 sufficiently small. Inequality (2) ensues now from (1), (5), (7), (13), and (14). 
+The following equality is valid for every nondegenerate covariance operator D and every v E Rd: 
+/(t,v)2exp (-l (Dt, t)) dt= (2r)d/2(detD)-I/2(D-Iv, v). 
+Ra 
+(15) 
+Making use of HSlder's inequality and (8), (12) and (15), we arrive at the estimate 
+(2,0 -~ f I(t, ~)~(t)l 
+TI 
+e 1/3 v/3(D-lv, v)1/2 (16) 
+dt < V~(2~r)d/2(det D)I/2 
+(recall that e -2a < 1 -a for 0 _< a < 1/2). 
+and (16). 
+Inequality (4) is a simple consequence of (3), (6), (7), 
+712 
+
+=====PAGE=====
+w 3. A Uniform Estimate of the Closeness of Densities 
+for (F1,F2) e ~d(,',e) 
+Lemma 3.1. Suppose that r >_ O, 0 <_ 6 <_ live, and (F1,F2) E ~d(r,e). Let a2 > 0, k = 1,2, 
+be the minimal eigenvalues of the operators Dk = cov Fk. Denote by pk(z), x E R d, the densities of 
+the distributions Fk. Let E~I = E~2. Denote a 2 = maxk=l,2 a~ and D = D1 + Dg. Suppose that 
+^ ~d 2 
+(2~r) -d [Fk(t)ldt < a~(27r)d/2(detDk)l/2, k- 1,2. (1) 
+Then there is an absolute positive constant Cl SUCh that the following estimate for the closeness of 
+densities is valid: 
+max sup [pl(X) p2(X)[ <_ cld ~2 -t- a2 ] k----l,2 (21r)d/2(detDk)l/2" zER d (2) 
+PROOF. Assume that the sets/'1 and T2 are defined by relations (2.7). From the inversion formula 
+for densities we obtain 
+[pl(x)- p2(x)l = (2~)-dlf :'("x)(~,(0- ~2(t)) dt I. 
+Rd 
+(3) 
+Note that if 0 < e < i/v~ then it follows from the definition of ~'d(r, e) (see (1.6)) that 
+(Dkv, v) < 3(D,nv, v), a~ = inf (Dkv, v) < 3a 2, (Dr, v) < 4<Dkv, v) (4) - H=I - - 
+for k, m = 1,2 and every v E R d. Using inequality (2.9) and relations (1.11) and (1.23), we find that 
+for t e T1 
+l~,(t)- F2(t)l < c(d + IIt112~2)- kfl,2max(Dkt' t)exp (-l(Dkt, t)(I- 5))" (5) 
+Recalling the conditions of the lemma, from (4) and (5) we can easily infer that, for t E/'1, 
+- maxexp - (Dl~t,t) 1- . [f,(t) F2(t)l <_ cd e 2 + a2 ) k=l,2 (6) 
+Taking relations (6) and (2.12) into account, we conclude that 
+7'1 
+m&x 
++ a 2 ] k=l,2 (2z)d/2(det DI~)I/2" (7) 
+Inequality (2) follows now from (2.7), (1), (3), (4), and (7). 
+w 4. A Nonuniform Estimate of the Closeness of Densities 
+for F e ~'d(r) 
+Lemma 4.1. Suppose that r >_ O, 
+F = .~(~) E Md*(%2,2 ), E~ = 0, (i) 
+713 
+
+=====PAGE=====
+and a 2 > 0 is the minimal eigenvadue of the operator D = coy(. Let p(x) and q(x), x 9 R d, be the 
+densities of the distributions F and @ = @(F). Then there are absolute positive constants cl, c2, 
+and ca such that 
+p(x) = q(x)exp(Oclra-l(d 3/2 + IID-1/2xIIZ)), 
+d~logp(y)ly_-~ <-~11D-~/2~112 for IIO-~/2~ll > 7, 
+(2) 
+(3) 
+whenever rdS/2/a < c~ and ru-lJlD-l/2zll < csd -1. 
+PROOF. Choosing c3 < 5/24, we can ensure that x 9 II for ra-lllD-1/2zll < csd -1, where 
+II is the set in Lemma 1.2. By this lemma, there exists a parameter h = h(x) 9 R d satisfying 
+relations (1.14)-(1.18). Using (1.16), we can choose cs < 5c4/12 8o as to validate the relation 
+Ilhllr ~ 2.4r~-XllD-1/2xll <_ c4 d-1 (4) 
+for every constant c.4 (which is also taken to be sufficiently small). In view of (1) and (1.15), the 
+conditions of Lemma 1.1 are satisfied for h = ]z. According to this lemma, we obtain 
+F(h) 9 ~'d(2"r), (5) 
+and relations (1.7)-(1.13) are valid for h = h (after necessary changes in notations). 
+Denote by/5(.) and ~(.) the densities of the distributions F(h) and @(F(h)). Then (1.12), (1.14), 
+and (4) imply that 
+f(z)= 1 _ exp(cOdllhllr) c 
+(2r)a/2(det D(h))l/2 - (2~/~ > (27r)t/2(det D)I/2" (6) 
+Recalling (4), (6), and (1.7) and choosing c4 sufficiently small, from equality (2.15) (applied to 
+the operators D and D(h)) we infer that 
+(D-1 (h)v, v) = IID-~/=vll 2 exp(cOdllhllr) (7) 
+for every v 9 R a. Also, we can verify that if the constants c2 and c4 are sufficiently small then 
+Lemma 2.1 with parameter 2r applies to the densities /5(.) and F(.) by (1), (4), (5), (7), (1.12), 
+and (1.13). The lemma together with (4), (7), (1.12), and (1.13) implies that 
+crd3/2 
+sup I/5(~) - e(y)l < yeR d -- a(2r)d/2(det D)I/2' 
+sup Idv/5(y)l < 4(D-iv' v)I/~ exp(cal{~llr) for every 
+yERd (2rr)a/2(det D)I/2 
+(8) 
+v 9 R a. (9) 
+Choosing c2 sufficiently small and using (6) and (8), we can validate the inequalities 
+rd 3/2 1 
+I/5(x) - ~(x)J < c < -. 
+~(~) - ~ - 2 
+(i0) 
+From (4), (6), (10), and (1.16) we obtain 
+/5(x) (27r)d/2(detD)1/2 exp Oc rd3/2 - ~+ I] D-112=11 9 (11) 
+714 
+
+=====PAGE=====
+It follows from (1.3) that 
+p(y) = iS(y)Eexp{(~,h) - (y,h)} for every y 9 R ~. (12) 
+Relation (2) follows now from (11), (12), and (1.18). By (12), we have 
+d~ log/~(y)lu=~ - d~ log/~(y)]~=~ - (~, h). (13) 
+Using (4), (9), and (11) and choosing c2, c3, and ca sufficiently small, we see that 
+d, log P(y)[,~=~ _< 5(D-Ix, x) 1/2. (14) 
+It follows from (1.17) that 
+I{D-mz, Dll2h - D-mx)l < 2.88ra-~llD-112xll s. (is) 
+It is obvious that 
+(z,~) = IlD-mxll 2 + (D-112z, Dll2h- D-112x). 
+Choosing c2, cs, and ca sufficiently small, from (7) and (13)-(16) we can easily derive (3). 
+(16) 
+w 5. A Nonuniform Estimate of the Closeness of Densities 
+for (FI,F2) e ~'d(r,e) 
+Lemma 5.1. Suppose that r,e > 0, (F1, F2) 9 .~g(r,e), and a~ > 0 are the minimal eigenvalues 
+of the operators Dk = cov Fk, Fk = -~q'(~k), k = 1, 2. Denote a 2 = maxk=l,2 a~ and D = D1 + D2. 
+Let pk(z), x 9 R ~, be the densities of the distributions Fk. Suppose that E~I = E~2 = O. Then 
+there are absolute positive constants cl,...,c8 such that if rdS/2a; 1 <_ cl, ~2llD;1/2~(~)ll _< c~, 
+9 R g, and ~ <_ csd -1/2, then, for k = 1, 2, there exist parameters hk = hk(x(k)) 9 Rg satis[ying 
+~ (hke ) relations 
+E~k(hk) = x(k), 
+Ilhkllr < 1/2, 
+o'kll~kll < IID-;~/2hk < 2-411D;~/2~(,,)11, 
+IID~/% - D-2/~(~)II <_ 2.88~-~,;~11D;~/~(,,)11 ~, 
+(i) 
+(2) 
+(3) 
+(4) 
+where 
+(1 
+Eexp((~k, hk)- (X(k), hk} ) --exp ~--2[ D;1/2X(k)12 + lO.080Tffkl [[D;1/2X(k)H 3 ) 
+~',llh~ - h,2ll < IID~/~h - D~/2~21 < IID~-~/~o)- D~-~/~(~)II 
++~,=~,~max ID2/~(~)11(~,-1 ~=~.~m~ D-'/~ ()11+ ~), l - ~, 2, 
+(~,(~,),~(~)) e ~(2~, c~(~ + r~,-~ m~xllD2/~(,,)ll + ,/,',,-'A)), k----l,2 
+(5) 
+(6) 
+(7) 
+A = D~-l/2x(1)- D11/2x(2)[[. (8) 
+Moreover, i[ we additionally assume that x(1 ) = x(2 ) = x, ~211DU~II <_ ~d-~, ~ <_ ~,d-~/~ 
+and 
+Fk e ~g*(r, 2, 2), k = 1,2, (9', 
+71! 
+
+=====PAGE=====
+then the following representation holds for the density pl (x): 
+pl(x) = p2(x)exp 0c8 e(v~+ min ID~U2x ) + -~(d+ rain D~-l/2x[[ 2) 9 (10) k---l,2 '~ 1;----1,2 
+PROOF. Using the definition of ..~e(r, e) (see (1.6)), recalling (2.12) and (2.15), and choosing c3 
+sufficiently small, we obtain 
+(D:,v) _< 2(D:,,v/, o'2 ___ (111 
+(Dr, v) < 3(Dkv, v), (D~lv, v) < 2(D[lv, v) 
+for k, l = 1, 2 and every v E R e. 
+Fix k - 1 or k = 2. Choosing c~ < 5/24, we infer that z(k) E IIk- {z E Rd: 4.Sva~ -1 [n'~l/2xl[ 
+_< 1} for ra~ 1 D'~l/2x(k)H <_ c2. Thus, the random vector ~/~ satisfies the conditions of Lemma 1.2 
+(with a -- at:). Therefore, there is a parameter hk = hk(z(k)) E R d satisfying (1)-(5). Using (3), we 
+can choose c2 < 5c9/12 so as to validate the relation 
+Ilhkllr _< 2.4r i-llln -l/2 (k)11-< c9 (12) 
+for every constant c9 (which is also chosen sufficiently small). Using (2) and the membership (F1, F2) E 
+9 ~e(r,e), we see that the conditions of Lemmas 1.1 and 1.4 are fulfilled for h = hk- These lemmas 
+imply that 
+(Fl(hk),F2(hk)) E .~e(2r, 2(e + Ilhkll )), Fl(hk),F2(hk) e ,~r k = 1,2, (13) 
+and that (1.7)-(1.13) and (1.19)-(1.23) are valid for h = ik (a~ter necessary changes in notation). 
+Now, we estimate HAl - h211. Applying inequality (1.20) (with h = 0), we obtain 
+I(Dau, v) - (Dzu, v)l < 2eZ(Du, u)I/2(Dv, v) I/2 (14) 
+for all u, v E R d. By (1.9), for every u E R d we have 
+E(~-~(hk),u) = (Dkhk,u) + 2011hkllr(Dku, u)~lZ(Dkhk, hk) llu, (15) 
+and, with (1) taken into account, 
+1 2 
+I(Dahl,u)-(O2h2,u)l < I(zo)-z(2),u)l+~-~llhkllr(Oku, u)al2(okhk, ha)l/Z. (16) 
+k=l. 
+Now, for every u e R d it follows from (8), (11), (14), and (16) that 
+[(Dlhl,u) - (Dlh2, u)[ <_ h(Dlu, u) 1/2 
+2 
++ ~_, Ilhkllr(Dlu, u)V2(Dl:hi~,hk)V2 + 692(D1u, u)1/2(D2h2,h2) 1/2. (17) 
+k=l 
+Putting here u = D-1U2v, we infer that 
+[(Dl/2hl, v) -(D]/2h2,v)[ < Ilvll A + Z Ilhkll'( Dkhk,hk)l/2 + 6eZ(D2h2'h2)1/2 (18) 
+k--1 
+716 
+
+=====PAGE=====
+for every v 9 R ~. It follows from (3), (II), and (18) that 
+2 
+0.111~1 - 7,211 _< IlD~/2hl - D~/2h2ll _< A + c(llhlllT, + 11i,211r + ~) Y~llD-~mz(k)ll 9 (19) 
+k=l 
+Inequality (6) can be derived easily from (3), (8), (11), (19), and symmetry reasons. 
+Choosing c2, cs, and c9 sufficiently small and recalling (8), we can validate the inequalities 
+( / ~02 - r: 1 A + ([Ihlllr + IIh2[[7, + e 2) ~HD-s k=l 
+_< 7,:1 ~ i~)Sx<k)ll + IIh1117, + IIh2117, + e 2 + ru-lA _< 1. (20) 
+k=l 
+Introduce the functions 
+gl:(z)=cp(Fl~,z), gkt(z)=cP(-ffk(ht),z), k,l= l,2 (21) 
+(see (0.1)). Now, using (11), (12), (19)-(21), and Lemma 1.3, we obtain 
+2- -d,,dt, gl(h2) [ < ce~llullr(Oxv, v ). (22) id.d~g1(hl ) 2 - dudvgl2(O ) = 2 - Id~a~gal(0) - ~- 
+Using (2), (11), (12), (19)-(21), and (0.2), we similarly obtain 
+"-- - d,,gl(h2)] < ,i~#u(o) 2- 2 " - d~a12(0) I d~gl(hl) ce~(Dlv, v). (23) 
+It follows from (4), (11)-(13), (20)-(23), (1.4), (1.5), and (1.7) that 
+2- C(~ q- 7"0 "-1 =~,z [d.d~g.(O)- d.d~9=(0)l _< p__~llD~-l/~:qk)ll + v'7~)llullr(Da(hk)v,v) (24) 
+and similarly 
+2- c@ A- 7"0. -1 l~ga1(0)- d~n=(o) _ max Io~-l/2x,k~ll + ~)2(Ol(hk)v,~J ) (25) k=1,2 " " 
+for all u,v 9 R d. Relation (7) ensues now from (13), (21), (24), (25), and the definition of the 
+classes ~'a(r, e). 
+We turn to proving (10). We have 
+x(1 ) = z(2 ) = x and consequently A = 0 (26) 
+(see (8))-- Take k = 1 or k = 2. Denote by/~t(.) and ~t(-) the densities of the distributions Ft(ht) 
+and r Using (3), we choose c6 < 5c~0/12 so as to validate the inequalities 
+IIh~llT, <- 2.4~11D-~ 1/2z I <- cxod-a (27) 
+for every constant c10 (which is also chosen sufficiently small). Afterwards, (1.12), (1), (26), and (27) 
+imply that 
+1 _ exp(c0dll~llr) e co 
+~k(x) = (2x)d/2(detDk(hk))l/2 -- (2~r)d/2(detDk)l/2 = (21r)d/2(detDk)l/2. (28) 
+717 
+
+=====PAGE=====
+We can verify that if the constants cl and cl0 are sufficiently small then Lemma 2.1 with parameter 
+2r is applicable to the densities tbk(.) and ~t(') by (9), (13), (27), (1.7), (1.12), (1.13), and (2.15). This 
+lemma together (11), (27), (1.12), and (1.13) implies that 
+li~,(~) - ,~,(x)t _< 
+crda/2 
+a(2~r)d/2(det Dt )ll 2" 
+Choosing ca sufficiently small and using (28) and (29), we validate the inequalities 
+From (28) and (30) we derive 
+(29) 
+rd 312 1 l~5k(x)- ~t(x)l < c < -. (30) 
+~k(z) a - 2 
+ecO 
+~k(~) = (2~)d/2(de t Dk),/2. 
+Choosing c7 sufficiently small and using (1.6) and (2.12), we find that 
+det D1 = e c~ det D2 = e c~ det D2. 
+It follows from (1.3) that 
+(31) 
+(32) 
+718 
+k = 1,2, (38) 
+(37) 
+(39) 
+Consider the functions 
+Ck(z) = r z) - (z,z) = logEexp((z,{k) - (z, z)), 
+for z 9 R d, [[z[[r < 1. From (1.1) and (1) we obtain 
+d~r = E(~k(hk),u) - (x,W = 0 
+(()2) di/2r r 
+iba(x) = ~(x)exp Ocd ~ + - +- min [DTa/az . (7" cr k=l,2 " 
+pk(x) = ibk(x)Eexp((ltk,~k ) --(irk, x)). (33) 
+Now, compare i61 (x) and i~(x). Choosing c6, c7, and clo sufficiently small and using (7), (9), (11), (26), 
+(27), (1.7), (1.12), and (1.13), we see that the distributions Fl(hl) and F"'2(h2) satisfy the conditions 
+of Lemma 3.1 with parameters 
+= 2r, g = cs(e + ra -1 min [[D71/2x ). (34) k=l,2" " "" 
+Using (2), (1.12), (1.13), and Lemma 3.1, we arrive at the estimate 
+- max (35) li61(x) ~(x)] g cd g2 + 0 .2 ] k=1,2 (2rr)d/2(detDk)l/2" 
+From (31), (32), (34), and (35) we can easily derive the inequalities 
+( 1_ li51(z) - h(x)l < cd g2 + < 2' (36) ~(x) - ~2 ) - 
+provided that ca, c6, and c7 are sufficiently small. Therefore, (34) and (36) imply that 
+
+=====PAGE=====
+and from (1.2), 
+d~r = (Dl~(h)u,u) > 0 (40) 
+for all u,h e R d, u 7t O, Ilhllr < 1. From (39) and (40) we can easily infer that the functions Ok(z) 
+take their minimal values in the domain IIz[[r < 1, z E R d, at the point z = hk. Hence, 
+[r - r -~ max{lr - r lr - r (41) 
+By (1.22), (3), (11), and (38), for I= 1,2 we have 
+]r - r < c min (e -t- ra -1 D;'  II) IID;'  IIL (42) -- k----l,2 
+Relation (10) ensues now from (33), (37), (38), (41), and (42). 
+w 6. A Nonuniform Estimate of the Closeness of Conditional 
+Densities for F E .r 
+Given x = (xl,..., xd) E R d, d _> 2, let x' = (xl,..., Xd-1) denote the vector constituted by the 
+first d - 1 coordinates of x. Also, we use the prime to denote the (d- 1) x (d - 1)-matrix D' that 
+comprises the first d - 1 rows and the first d - 1 columns of a d  d-matrix D. 
+Lemma 6.1. Assume r >_ 0 and 
+F =-.~'(() E .~a*(r, 4,4); moreover, lid> 1 thenF'=.~((')Ea/~_l(r,4,4 ). (1) 
+Suppose that E~ = 0 and the last coordinate ~d of ~ does not correlate with the preceding ones. Let 
+a 2 = (Ded, ed) = E~ > 0 be the minimal eigenvalue of the operator D =cov F. Denote by p(x), 
+x E R d, the distribution density of ~. Let p'(x'), x' E R d-l, be the density of the vector ~'. Denote 
+by 
+PCa)(xd I e R 1, (2) 
+the conditional density of the dth coordinate of the vector ~ E R d for ~l = x I fixed. Given d = 1, 
+put p(1)(x] [ x') = p(x). Denote by Kd = Kd,z, the corresponding one-dimensional conditional 
+distribution. Then there are absolute positive constants Cl,..., c~ such that the following assertions 
+are valid for rdS/2/a <_ cl and I(D')-l/2x'l < c2a/dS/2rt): 
+For d > 2, there is a parameter h' = h'(x') E R d-1 giving a solution to the equation E~(h ') = x'. 
+Introduce the parameter h E R d whose first d- 1 coordinates coincide with the correspondinD~ 
+coordinates of the vector h I and hd = O. g d = 1 then take h = O. Denote y = (0, 0,..., O, Yd) E R , 
+where Yd = ed). Then 
+[Yd[ <-- 2.88rI[(D')-112x'[[ 2 <- 2.88r [[xt[[2 a2 (3) 
+and if [Xd[ ~ caa2/dr then the following representation is valid for the density V(Xd) of the distribution 
+Hd = KdE-yd: 
+v(xd) =  .(xd)exp 0c4  r 
+where ~a(') is the density of the normal law with zero mean and variance r and 
+2x/~r exp < V(Xd) < ~ exp . ~, r -V"~r ~, 4r 
+*) For d = 1 we use the natural agreement I(D')-l/2z' I = II(D')-l/2z'll = [z'l = IIx'll = 0. 
+, (4) 
+(5) 
+719 
+
+=====PAGE=====
+Moreover, the following inequality holds for every x d E RI: 
+v(za) < --exp -min -- . (6) 9 -- cr 4a 2 ' dr 
+PROOF. First we prove (3)-(5). For d = 1 they can be derived easily from Lemma 4.1. 
+Take d > 2. Fix x' ~. R d-l, I(D')-l/2x'l < c2a/dS/2r, where c2 is as small as needed for the below 
+arguments. Observe that in the proof of (6) we use the obvious possibility of choosing c2 and c3 so 
+that 4c2 = c3. Now, choosing c2 sufficiently small, we validate the inequalities 
+12tSar II(D')-~/2x'll - < 12rdU2j(D')-l/2x'15T - < 12C25d - < 2"1 (7) 
+The distribution F' = .E"({') satisfies the (d - 1)-dimensional version of Lemma 1.2. By this lemma, 
+there is a parameter h ~ E R d-1 satisfying the relations 
+E~'(h') = x', IIh'llr ~ 1/2, ~llh'll ~< II(D')'/2h'][ <~ 2.411(D')-~/2~'1l. (s) 
+Now, we can determine the parameter h E R d (see the statement of the lemma). It is clear that 
+(h, y) = 0, and consequently 
+Eexp((h,~) -(h,x + y))= Eexp((h,{) -(h,x)) = Eexp((h',~')- (h',x')). (9) 
+Denote by ~(.) and i~(') the densities of the conjugate random vectors ~(h) and ~'(h'). By (1.3), the 
+densities p(.) and p'(.) can be represented as 
+p(x) = p(x)Eexp((h,~) - (h,x)), p'(z') =/~(x')Eexp((h',~') - (h',z')). (10) 
+It follows from (2), (9), and (10) that 
+"(Xd) = p(d)(Xd + Ya l x') = p(~ + y) P(~ + y) f(x') ~(x') (11) 
+Moreover, since hd = 0, from (9), (10), and the conditions of the lemma we can easily derive the 
+equalities 
+.~(~'(h')) = .2~((~(h))'), E(~(h))' = E~(h') = z', cov~'(h') = (D(h))', 
+(Dh, ed) =0, Ilhi[ = IIh'll, II(D')l/~h'll = [[D1/2hl[. (12) 
+Using (7), (8), and (12) and choosing c2 < 5c7/12, we validate the inequalities 
+1--I1( c7 Ilhllr < LIID'/2hllo" <- D')-l/2x'[[ < (13) 
+for an arbitrary absolute positive constant c7 which is also chosen sufficiently small. By (8)_and (12), 
+Lemma 1.1 is applicable to the distributions of the conjugate random vectors ~(h') and ~(h). The 
+lemma implies that 
+-s E ~r -s176 E .~r (14) 
+Using (1.9), (8), (12), and (13), we obtain inequality (3). It follows from (1.12) and (12) that 
+(det D(h)) 1/~ -- (det D) 1/2 exp(cOdllhllr), 
+(det(D(h))') 1/2 = (det D') 1/2 exp(cOdllh'llr). (15) 
+720 
+
+=====PAGE=====
+Denote by ~qrn, l, m = 1,..., d, the entries of the matrix (D(h)) -1. According to the conditions of 
+Lemma 6.1, det D = a 2 det D ~. Therefore, applying the inversion formula for matrices, from (12) 
+and (15) we easily derive the relation 
+det(D(h))' _ (7"-- 2 exp(0~llhllr). (16) Xdd -- det D(h) 
+Return to (11). Using (12) and (14) and applying the (d- 1)-dimensional version of Lemma 4.1 
+(with parameter ~ = 2r), we see that 
+(x') = 1 exp(06"7"o'-1 d 3/2). 
+(2r)(a-1)/2(det(D(h))t)l/2 (17) 
+The conditions of Lemma 4.1 are fulfilled due to (1), (13), (14), (1.7), (1.12), (1.13), (2.15), 
+and Remark 1.1, by choosing c1, c2, and c7 sufficiently small. 
+To estimate/~(z + y) we also apply Lemma 4.1. Introduce the centered random vectors ~*(h) = 
+~(h) - E~(h) = ~(h) - a, where a = (xi,z2,...,Xd-l,Ya) 9 R d (see (12) and the definition of ya). It 
+is clear that E~*(h) = 0 and .Z'(~*(h)) 9 ~zc'a(2r) (see (14)). The density p*(z) of the random vector 
+f*(h) can be rewritten as p*(z) =/5(z + a). Putting here 
+we obtain 
+z=z+y-a=z (a)=(0,0,. ,0,za)9 ~ (18) 
+/5(~ + y) = p*(g~)). (19) 
+Using (13), (16), and (18) and choosing c7 sufficiently small, we can easily derive the relation 
+z2a exp(Ocdllhllr)= x 2 I[(D(h))-l/2:r(a)ll2- xda:r~- ~ ~-~(1 + Ocdl]hllr). (20) 
+By Lemma 4.1 (with parameter ~ = 2r), we obtain 
+) p*(x (d)) = (2rr)a/2(detD(h))l/2 exp - H(O(h))-X/2x(d)ll 2 + Ocra-l(d 3/2 + H(D(h))-l/2x(d}[[ 3) 9 
+(21) 
+The conditions of the lemma are fulfilled due to Remark 1.1, and (1), (13), (14), (20), (1.7), (1.12), 
+(1.13), and (2.15) by choosing Cl, c3, and cr sufficiently small. 
+Relation (4)follows now from (11), (13), (16), (17), and (19)-(21). Inequalities (5)ensue from (4), 
+if we take Cl, c2, and ca to be sufficiently small. 
+To prove inequalities (6) (for d > 1), let the coordinates of the parameter h* 9 R d be defined by 
+the equalities h~ = 0, j = 1,..., d- 1, and h~ = c3/4rd. Below we choose ca = 4c2 as small as needed. 
+Denote by/5.(.) the density of the conjugate random vector ~(h*). By (1.3), the density p(.) can be 
+represented as 
+p(x) =/5,(z)Eexp((h*,~) - (h*,x)). 
+It is obvious that 
+(h*,z) - CaXd 
+4rd" 
+Choosing c3 < 1, we obtain 
+(22) 
+(23) 
+(24) ca 1 llh*llr = 43 < ~" 
+We can thus apply Lemma i.I, which implies 
+logEe (h ,D = (Dh*,h*) 1 + Ollh*llr < 16r2d2 _ 16r--'~ 
+(det 9(h*)) 1/2 = (det 9) 1/2 exp(c0dHh* Hr) 
+(25) 
+(26) 
+721 
+
+=====PAGE=====
+for xd > c3~r2/dr. Moreover, 
+.s E dd(2r). (27) 
+Recalling (1), (24), (26), (27), (1.7), (1.13), and (2.15) and choosing cl, c2, and c3 sufficiently small, 
+we can apply Lemma 2.1 with parameter ~ = 2r to/L('). By (24), (26), and (1.13), the lemma implies 
+sup Ip,(w)l < (1 + crda/2a -1) < 
+weRd -- (2~r)d/2(detD(h,))l/2 - (2~r)d/2(det D)I/2 ' (28) 
+if we take cl to be sufficiently small. 
+Now, let d > 2. Applying the (d - 1)-dimensional version of Lemma 4.1, we see that 
+p'(x') = i (2~r)(d_l)/2(det D,),/2 exp (-111(D')-x/2='l12 
++ Ocra-'(d a/2 + II(D')-l/2z'llS)). (29) 
+The fulfilment of the conditions of Lemma 4.1 is guaranteed by (1), (24), (26), (27), (1.7), (1.13), 
+and (2.15) on choosing Cl, c9, and ca sufficiently small. Moreover, once more choosing cl and c2 in 
+an appropriate way, from (29) we infer that 
+1 
+p'(x') > 2(2~r)(d_,)/2(de t D,)1/2 exp(-[l(D')X/2x'][2). (30) 
+The conditions of the lemma and the equality 4c2 = ca for Xd > cacr2/dr imply 
+d~2 C3Xd II(D')l/2z'[I 2 < ~ < - - 16rd" (31) 
+Choosing c3 sufficiently small and using (3), (24), and (31), we obtain 
+I<h*, y>l- calY 14rd - < 3c3[[(D')-U2x'[[24d - < 64d2r3C2Xd < 16rd'CaXd (32) 
+It follows from (11), (22), (23), (25), (28), and (30)-(32) that 
+V(Zd) <_ CexP(a c3[xd[)16dr (33) 
+for xd >_ csa2/dr. For d = 1 inequality (33) can be derived from (22), (23), (25), and (28), since in this 
+case V(Xd) -- p(x). It is clear that inequality (33) can be obtained similarly in the case Xd <_ -csa2/dr. 
+If [Zd[ < csaZ/dr then we can use inequalities (5). Inequality (6) ensues from (5) and (33). 
+w 7. A Nonuniform Estimate of the Closeness of Conditional 
+Densities for (F1, F2) E ~'d(r, 0) 
+The notation at the beginning of w 6 will be used in this section too. 
+Lemma 7.1. Suppose that r _> 0 and (F1,F2) E ~d(r,O). Let 
+Fk = e .q(r.4.4); moreover, i/.d> 1 then - .6"_.(r.4.4) (1) 
+/'or k = 1, 2. Suppose that E(I = E~2 = 0 and the last coordinates ~k,d of the vectors ~k do not 
+correlate with the preceding ones. Let a 2 = (Ded, ca) - E~,d > 0 be the minimal eigenvaJue of the 
+722 
+
+=====PAGE=====
+covariance operator D = D~ = cov Fk. Let p~(z), z 9 R d, be the densities of the vectors ~. Denote 
+by p~(z'), z' 9 R d-x, the densities of the vectors ~'~. Let 
+p~'0(x~,,d Ix~,) ' ' 9 = p~(~)/~(~), ~ = (~,~,.. ,~,d), (z) 
+be the corresponding conditional densities of the dth coordinates ~k,,~ of the vectors ~k 9 R d for fixed 
+values of ~' k = x~. Given d = 1, put p~l)(zk, 1 I z~) = pk(zk,1). Denote by K~.,d the corresponding one- 
+dimensional conditional distributions (depending on x~). Then there are absolute positive constants 
+ca,...,cs such that the following assertions are valid for rd3/2/a < cx, [(D')-x/2z'k[ < c2a/d3/2r, 
+k= 1,2: 
+For d >_ 2 there exist parameters h' k = h~(z.'k) 9 R d-1 which give a solution to the equations 
+E~(h~,) = z'~. Introduce the parameters h~ 9 R d whose first d- 1 coordinates coincide with the 
+corresponding coordinates of the vectors h~ and hl~,a = O. If d = 1 then take hk = O. Let 
+A = (D')-a/2z~ -(D')-'/2x~II, r = max I(D')-'/2x~,ll . k=l,2 (3) 
+Denote Yk = (0, 0,..., O, Yk,d) 9 Ra, where Yk,d = E(~/~(hk), ed). Then 
+[Yl,d - y2,al <- c3( r2a-lr3 + TAr). (4) 
+Denote by vt(w) the density of the distributions Hk,d = Kk,dE-vk,d. Then the following representa- 
+tion is vMld for Iwl < c4a2/dr: 
+Moreover, for 8a < w < c4a2/dr we have 
+d w d w 
+az---r-l~ < 8~- 2, az--"r-l~ > 8-~- 2, k= 1,2. (6) 
+PROOF. For d = 1, the assertion of the lemma can be derived easily from Lemmas 4.1 and 5.1 
+(see (4.3) and (5.10) with e = 0). Note that in this case F = A = 0. 
+Take d > 2. Fix x~ 9 R d-l, (D')-l/2x~ < c2a/dS/2r, k = 1, 2, where c2 is as small as needed 
+for the below arguments. Choosing c2 < 5/24, we validate the inequalities 
+12r ii(D,)_,/~xl, < 
+50" 
+12rdl/2 
+5a 
+12c2 1 I/ ',, ,lltD,)-X/2Zkl <_ ~ <_ 2" (7) 
+Choosing cl and c2 sufficiently small and comparing (1) and (5.9), we see that the distributions 
+F~ = ~ (~) meet the conditions of the (d- 1)-dimensional version of Lemma 5.1 (with e = 0), which 
+implies existence of parameters h~ 9 R d-1 satisfying the relations 
+E~k(h~) = z~, [Ih~[[r _< 1/2, o'llh~l I _< I[(D')X/2h'kl[ < 2.411(D')-x/ 411, 
+Ilh  - _< ~-'ll(D')'/~hl -(D'y~h~II -< + 
+(-~(~ (hl)),~(~(h~))) 9 ~d_l(2r, c(ra-lr + v/'~)). 
+(8) 
+Now, we can determine the parameters hk E R d (see the statement of the lemma). It is clear that 
+(hk, Yk) = O, and consequently 
+Eexp((hk,(.k)-(hk,zt~ +yk))=Eexp((hk,~k)-(hk,zk))-'Eexp((h~,~)-(h~,x~)). (9) 
+723 
+
+=====PAGE=====
+Denote by i~k(')and i~k(') the densities of the conjugate random vectors h(h/:) and ~(h~:). By (1.3), 
+the densities pk(.) and p~:(.) can be represented as 
+pl~(xk) = 16k(xk)Eexp((hk, fk> -- (hl~,xi~>), 
+It follows from (2), (9), and (10) that 
+,~k(~k,d) = P[d)(~k,d + Yk,dl~'k) = Pk(~* + Yk) r 
+(10) 
+Moreover, since hk,a = 0, we can easily infer from (9), (10), and the conditions of the lemma that 
+! <Dhk,~d>=0, -V(~(hl,)) =-V((h(h~))'), E(h(hk))'= E~(hs =xk, 
+r = (D~(hk))', IIhklJ = IIhs II(D')l/2hs = IIDl/2hkll, (12) 
+Ilhl - h'~[I = lib, - h211, II(D')l/2h'~ - (D')I/2h'~tl = IID~/2h, - D'/2h211. 
+Here Dk(hk) = cov~k(hk). Choosing c2 < 5c6/12 and using (7), (8), and (12), we validate the 
+inequalities 
+~---~ II ~ (131 IlhkllT < LIID'/2hkll < (D')-l/2zs < a 
+for an arbitrary absolute positive constant cr which is also chosen sufficiently small. Introduce the 
+functions 
+gk(z) = ~(Fk,z), ~kl(z) = ~(F/~(ht),z), k,l = 1,2 (14) 
+(see (0.1)). It follows from (1.2), (1.8), (3), (8), and (12)-(14) (with c~ sufficiently small) that 
+Idh2_hlde,~gx(z)]==h~+,~(h2_h~)l < c('r2a-lF3 + 7"AF) (15) 
+for 0 _< ct < 1. Using (14), (15), and (1.1), we infer that 
+](Eh(hl),ed) - (Eh(h2),ed>] _< c(r2a-lF 3 + TAF). (16) 
+From (1.21), (3), (8), and (13) (with c~ sufficiently small) we infer that 
+I(Eh(h2), ed) - (Eh(h2), ed) I _< cr2a-lF 3. (17) 
+Inequality (4) is an obvious consequence of (16) and (17). 
+Applying the (d- 1)-dimensional version of Lemma 5:1 (with the parameters "? = 2r and f = 
+c(7a-lF + V~); see (8), (12), and (5.10)), we obtain 
+pl(Xl) =]2(x~)exp Oc-~d(dq- F 2 +o'v-IA) . (18) 
+The conditions of Lemma 5.1 are fulfilled due to (i), (3), (8), (13), (I.7), (i.12), (I.13), (2.15), 
+and Remark 1.1 on choosing Cl, c2, and c6 sufficiently small. 
+Recalling (8), (12)-(14), and (0.2) and using eemma 1.3, we infer that 
+l 2- 2- dudvgxl (0) c(r2a-2r 2 + - dudvg12(O ) < "r~r-XA)llullr(Dv, v ), (19) 
+2- 2- - d,,gl2(O)[ <_ ra-lh)(Dv, v) (20) Idvgll(O) c(r2a-2F2 + 
+724 
+= fik(xk + Yk) (11) 
+r163 
+
+=====PAGE=====
+for all u, v E R ~. Choosing c2 sufficiently small, we satisfy the inequality 
+e = ra-lr + ~h < 1. (21) 
+By (13), we can apply the assertions of Items (b) of Lemmas 1.1 and 1.4, which imply that 
+(Fl(h2),F2(h2)) E .~d(2r, 211h211r), Fk(hk) e .~r k = 1,2. (22) 
+It follows from (3), (13), (14), (19)-(22), (1.4), (1.5), and (1.7) that 
+2- 2- (23) - dudvg22(O)l < = dudvg11(O ) cellullr(Dk(hk)v,v), k 1,2, 
+id~aa(0 ) 2- - (24) -dvg2z(O ) < ce2(Ok(hk)v,v), k 1,2, 
+for all u, v E R d (recall that D = D1 = 92). From (14), (22)-(24), and the definition of the classes 
+.~a(r, e) we infer that 
+(.~'(~l(hl)),-~a"(~2(h2))) = (Fl(hl),F2(h2)) E ~'a(2r, ce). (25) 
+Now, let zl,a = x2,d = w. By (11) and (18), in order to compare vt(w), k = 1,2, we have to 
+compare/~t(xt + Yt). To this end, we use again Lemma 5.1. Introduce the centered random vectors 
+~(ht) = ~t(ht) - E~t(ht) = ~t(ht)-at, (26) 
+where at = (zt,1, zt,2,..., xt,a-1, Yk,a) E R a (see (12) and the definition of Yt,a)- It is clear that 
+E~(hl) = E~(h2) = 0. (27) 
+Moreover, the densities p*k(t) of the random vectors ~(ht) can be rewritten as p~(t) = ~t(t + at). 
+Putting here 
+t = t~ = zt + yt - at = (0, 0,..., 0, w) e a ~, (28) 
+we obtain 
+Pt(zt + Yt) = P*k(t~,) 9 (29) 
+It follows from (25) and (26) that 
+(.L,e(~(hl)),-~e(~(h2))) E ~'d(2r, ce). (30) 
+By (12) and (13) (with c6 sufficiently small), Lemma 1.1 is applicable to the distributions of the 
+conjugate random vectors ~(h~) and ~t(ht), k = 1,2. Using this lemma (formula (1.12)) and taking 
+(12) into account, we see that 
+(det Ok(ht)) 1/2 = (det 0) 1/2 exp(cOdllhtllr), (31) 
+(det(Dt(ht))') 1/2 = (det 0') 1/2 exp(cOdHh~llr ). 
+Let x~ ), l,m = 1,...,d, be the entries of the matrix (Dt(ht)) -1, k = 1,2. By the conditions of 
+Lemma 7.1, we have det D = a 2 det D ~. Therefore, applying the inversion formula for matrices, from 
+(12) and (31) we easily infer that 
+det(Dk(hk))' a_ 2 = = exp(0 l[hkll ). (32) 
+725 
+
+=====PAGE=====
+In view of (13), (28), and (32), choosing c~ sufficiently small, we can easily validate the relation 
+w 2 
+[[(Dk(hk))-'/2t,,,[[ 2 = ((Dk(hk))-ltw,t,,,) - x(~)w2 _< ca2--. (33) 
+By Lemma 5.1 (with parameters ~ = 2r and g = ce), we obtain 
+p~(tw) = p~(tw)exp(Oc(z(v/'d + [[(Dl(hl))-a/2twl[) + ra-l(d + I[(Dl(ha))-l/Zt~,l[2))2). (34) 
+The conditions of the lemma are fulfilled due to (1), (3), (13), (27), (28), (30), (31), (33), (1.7), (1.13), 
+(2.15), and Remark 1.1 on choosing cx, ca, and c6 sufficiently small. Relation (5) follows from (11), 
+(18), (21), (29), (33), and (34). 
+Using (11) (with zk,d = w), (28)-(30), and inequality (4.3), we now see that 
+d L d---~logv~,(z)l,=,~ - w-'dt,~logp*~(t)[t=t,~ <_ - [[(Dk(hk))-l/2t,~[[ 2 (35) 
+for 7 < ]](Dk(hD)-'/2t,~[[ < ca~dr, w > 0. The conditions of Lemma 4.1 are fulfilled due to 
+Remark 1.1 and relations (1), (13), (30), (31)-(33), (1.7), (1.13), and (2.15) on appropriately choosing 
+the constants O, c4, and c~. The same arguments are needed to derive the first inequality in (6) 
+from (13), (32), (33), (35). The second can be obtained similarly. 
+w 8. Estimates for the Quantiles of Conditional Distributions 
+Lemma 8.1. Suppose that the conditions o[ Lemma 6.1 are satisfied. Then there are absolute 
+positive constants o,...,ca such that 
+O0 O0 Oo 
+1(): /(:) 1 y2 i -'~a 2 ~"a~o exp --2--~ dy < v(y)dy <_ v~aexp dy 9 +~(.) 9 .-~(~) 
+[or 7d3/2/tr < Cl, I(D')-l/2x'[ < c2trld3/2r, and Izl < c3tr21 tiT, where 
+~,(z) = car(d 312 + dll(D')-i/2x'll(1 + Izl/a) + z2/~r2). 
+Lemma 8.2. Suppose that the conditions of Lemma 7.1 are satisfied. Denote 
+z2 
+Zl 
+for - cr < Zl <_ z2 _< oo, k= l,2. (1) 
+Then there are absolute positive constants c5,..., c8 such that 
+Ja(~ + x(~), oo) < g2(~, oo) < g,(~- ,,(~), oo) (2) 
+for rd3/2/a < cs, I(D')-l/2z~,l < c~a/d3/2r, k = 1, 2, and Izl _< cTa2/dr, where 
+~(~) - cs- a ~ + ~ d + + I~:h 6 = r ~ + ~-~A. O" tY3] ' (3) 
+We only prove Lemma 8.2. The proof of Lemma 8.1 repeats almost verbatim that of Lemma 8.2 
+and is therefore omitted. 
+726 
+
+=====PAGE=====
+Lemma 8.3. Suppose that the condition of Lemma 8.2 axe satisfied. Then there axe absolute 
+positive constants c9,..., ClZ such that if 
+rd3/2 Cl06r ell or2 < c9, [(D')-I/2x~[ < k = 1,2, 10a < z < b = ~ (4) a - - da/Zr ' - - dr 
+then 
+where 
+Jl(z + ~(5z/4),b) <_ J2(z,b) < Jl(z - fl(z),oo), 
+a(z) = ca2r2o'-X(d2 + d,~ + ~('V" + ~2/~ 
+(5) 
+(6) 
+PROOF. Put C12 -- 256c13, where C13 is the constant cs from Lemma 7.1. Execute the following 
+two changes of variables 
+y = g_(u) = ~, - a(~,) and y = g+(~,) = ~, + a(~,) (7) 
+in the integral J2(z, b) (see (1)). It is easy to see that choosing c9, c10, and Cli sufficiently small and 
+recalling (1), (3), (7), and (7.3), we can validate the following relations in the domain of integration: 
+O<fl'(u)<l/2, 1 <g~(u)<3/2, 1/2<g~_(u)<l, 
+y _< g_-l(y) _< y h- fl(5y/4), g~l(y) _> y _ fl(y). 
+(8) 
+(9) 
+Afterwards, using (7.5) and (7.6) of Lemma 7.1 essentially, we obtain 
+I U v2(g+(u))gl+(u) <_ v,(u), v2(g-(u))9_( ) >_ Vl(U). (10) 
+Inequalities (5) follow now from (1) and (7)-(i0). 
+Lemma 8.4. Suppose that the conditions of Lemma 8.2 are satisfied. Then there axe absolute 
+positive constants c14,...,c17 such that if 
+C150" C160"~2 (11) rd3/~ <_ c~4, [(D')-a/2~[ ___ d3/2r' k = 1,2, 10a < z < dr 
+then 
+where 
+Jl(z + v(5z/4), co) < J2(z, oo) < Jl(z- e(z),oo), 
+y(z) -- Cl7r2or-l(d 2 + d~ + ~(6/~ + z2/~3)). 
+(12) 
+(13) 
+PROOF. Let b and/~(.) be defined by (4) and (6). Put c17 = 2c12. Thus, v(z) = 2/3(z). Choosing 
+c14, c15, and c16 sufficiently small and estimating the integrals Jk(b, oo), k = 1, 2, from above by means 
+of (6.6) and estimating the integrals ,/1(', ") from below by means of (6.5), we obtain 
+g~(b, oo) <_ j,(z + ,(sz/4),z + ~(5z/4)), J2(b, oo) < Ji(z- ~(z),z- ~(~)). (14) 
+Inequalities (12) follow now from (1), (5), and (14). 
+PROOF OF LEMMA 8.2. Take 0 < z < 10a. 
+applying Lemma 7.1, we obtain 
+Choosing cs, c~, and c7 sufficiently small and 
+J2(z, 10~) = J,(z, 10~) + 0clsr2~-2(d 2 + d6). (15) 
+Afterwards, applying Lemma 8.4, we see that 
+Jl(10a -t- v(25a/2), cr <_ J2(10a, oo) <_ Jl(10a- v(10a), oo). (16) 
+727 
+
+=====PAGE=====
+Choosing c5, c6, and c7 sufficiently small and applying the inequalities of (6.5) in Lemma 6.1, we 
+obtain the estimates 
+Jl(lOa - v(lOa), 10a) < c19"r20"-2(d 2 -4- dt~), 
+Jl(lOa, lOa + v(25a/2)) < Clgr2cr-2(d 2 + dg). 
+(17) 
+(18) 
+Now, from (15)-(18) we can easily infer that 
+J2(z, oo) : Jl(z, oo) + Oc20r2q-2(d 2 A- d6). (19) 
+Put 
+C21 -- 2V/~ c20 eI21, r = c21"r2o'-l(d 2 -4- dg). (20) 
+It is clear that choosing c5 and cr sufficiently small (see (3) and (7.3)), we can validate the inequality 
+r < a. Consequently, choosing c5, c-c, and c7 sufficiently small and applying inequalities (6.5) of 
+Lemma 6.1, we see that for 0 < z < 10a 
+r r 
+Jl(z - r,z) > 2v/~------- ~ > c20"r2o'-2(d 2 + d6) (21) 
+and similarly 
+e-121r 
+Ji(z,z + r) >_ 2V~-----~ > c2~ + d6). (22) 
+Now, it follows from (19), (21), and (22) that 
+Jl(z+r, oo)<J2(z,~)<Jl(z-r,cr for 0<z< 10a. (23) 
+The assertion of Lemma 8.2 for z _ 0 can be derived easily from Lemma 8.4, (20), and (23). The case 
+of z < 0 is treated similarly. 
+References 
+1. A. Yu. ZaXtsev, "Estimation of the L~vy-Prokhorov distance in the central limit theorem for 
+random vectors with finite exponential moments," Teor. Veroyatnost. i Primenen., 31, No. 2, 
+203-220 (1986). 
+2. A. A. Borovkov, "On the rate of convergence in the invariance principle," Teor. Veroyatnost. 
+i Primenen., 18, No. 2, 217-234 (1973). 
+3. M. Csbrgb and P. l~v~sz, Strong Approximations in Probabihty and Statistics, Academic Press, 
+New York (1981). 
+4. S. Csbrg6 and P. Hall, "The Koml6s-Major-Tusns approximations and their applications," 
+Austral. J. Statist., 26, No. 2, 189--218 (1984). 
+5. Yu. V. Prokhorov, "Convergence of random processes and the hmit theorems of probability 
+theory," Teor. Veroyatnost. i Primenen., 1, No. 2, 157-214 (1956). 
+6. A. V. Skorokhod, Studies in the Theory of Random Processes [in Russian], Kievsk. Univ., Kiev 
+(1961). 
+7. J. Koml6s, P. Major, and O. Tusns "An approximation of partial sums of independent RV's 
+and the sample DF. I," Z. Wahrscheinlichkeitstheor. Verw. Geb., No. 32, 111-131 (1975). 
+8. J. Koml6s, P. Major, and G. Tusns "An approximation of partial sums of independent RV's 
+and the sample DF. II," Z. Wahrscheinlichkeitstheor. Verw. Geb., No. 34, 34-58 (1976). 
+9. A. I. Sakhanenko, "On the rate of convergence in the invariance principle for nonidentically dis- 
+tributed variables with exponential moments," in: Trudy Inst. Mat. (Novosibirsk), Novosibirsk, 
+3, 4-49 (1984). 
+728 
+
+=====PAGE=====
+10. E. Berger, Fast Sichere Approximation von Partialsummen Unabh~ngiger und Station~rer Er- 
+godischer Folgen von Zufallsvectoren, Dissertation, Universits GSttingen (1982). 
+11. I. Berkes and W. Philipp, "Approximation theorems for independent and weakly dependent 
+random vectors," Ann. Probab., 7, 29-54 (1979). 
+12. U. Einmahl, "A useful estimate in the multidimensional invariance principle," Probab. Theory 
+Related Fields, 76, No. 1, 81-101 (1987). 
+13. U. Einmahl, "Strong invariance principles for partial sums of independent random vectors," Ann. 
+Probab., 15, 1419-1440 (1987). 
+14. W. Philipp, "Almost sure invariance principles for sums of B-valued random variables," Lecture 
+Notes in Math., 709, 171-193 (1979). 
+15. U. Einmahl, "Extensions of results of KomlSs, Major and Tusns to the multivariate case," 
+J. Multivariate Anal., 28, 20-68 (1989). 
+16. A. Yu. Za~tsev, "A multidimensional version of the Hungurian construction," in: Abstracts: Sec- 
+ond All-Russian School-Colloquium on Stochastic Methods (Ioshkar-Ola, 1995), TVP, Moscow, 
+1995, pp. 54-55. 
+17. A. Yu. Za/tsev, Multidimensional Version of the Results of Koml6s, Major and Tusns for 
+Vectors with Finite Exponential Moments [Preprint], Univ. Bielefeld 95--055, FRG, Bielefeld 
+(1995). 
+18. V. V. Yurinsky, "On approximation of convolutions by normal laws," Teor. Veroyatnost. i Prime- 
+nen., 22, No. 4, 653-667 (1977). 
+19. A. Yu. Za~tsev, "On the Gaussian approximation of convolutions under multidimensional ana- 
+logues of S. N. Bernstein inequality conditions," Probab. Theory Related Fields, 74, No. 4, 
+535-566 (1987). 
+20. V. A. Statulevi~.ius, "On large deviations," Z. Wahrscheinlichkeitstheor. Verw. Geb., No. 6, 
+133-144 (1966). 
+21. L. Saulis and V. Statulyavichus, Limit Theorem on Large Deviations [in Russian], Mokslas, 
+ViVnyus (1991). 
+22. A. Yu. Zai'tsev, "An improvement of the U. Einmahl estimate in the multidimensional invariance 
+principle," in: I. A. Ibragimov and A. Yu. Za~tsev (eds.), Probability Theory and Mathematical 
+Statistics, Proceedings of the Euler Institute Seminars Dedicated to the Memory of Kolmogorov, 
+Gordon and Breach, Amsterdam, 1996, pp. 109-116. 
+TRANSLATED BY THE AUTHOR 
+729 

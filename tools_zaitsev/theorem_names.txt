@@ -1,0 +1,50 @@
+# name  file:line  paper label   (the 49 theorems Zaitsev.<name>, each stated and proved exactly once)
+thm_1_3 Zaitsev/Proofs/Final.lean:70 Theorem 1.3
+claim_1_4a Zaitsev/Proofs/Cor14.lean:1163 Claim 1.4a
+cor_1_4 Zaitsev/Proofs/Final.lean:88 Corollary 1.4
+thm_1_5 Zaitsev/Proofs/Sec8e.lean:316 Theorem 1.5
+thm_1_6 Zaitsev/Proofs/Final.lean:53 Theorem 1.6
+remark_1_7 Zaitsev/Proofs/Easy.lean:330 Remark 1.7
+claim_1_2a Zaitsev/Proofs/Laplace.lean:539 Claim 1.2a
+classA_mono Zaitsev/Proofs/ClassA.lean:112 Unnumbered fact (a)
+classA_conv Zaitsev/Proofs/ClassA.lean:234 Unnumbered fact (b)
+gaussian_mem_classA Zaitsev/Proofs/ClassA.lean:1937 Unnumbered fact (c), inclusion `⊇`
+classA_zero_iff Zaitsev/Proofs/ClassA.lean:1945 Unnumbered fact (c)
+eq_2_2 Zaitsev/Proofs/ClassA.lean:894 (2.2)
+remark_2_3 Zaitsev/Proofs/ClassA.lean:1597 Remark 2.3
+lemma_2_4 Zaitsev/Proofs/ClassA.lean:1323 Lemma 2.4
+lemma_2_5 Zaitsev/Proofs/ClassA.lean:646 Lemma 2.5
+cor_2_6 Zaitsev/Proofs/ClassA.lean:664 Corollary 2.6
+lemma_2_7 Zaitsev/Proofs/ClassA.lean:748 Lemma 2.7
+lemma_2_8 Zaitsev/Proofs/ClassA.lean:758 Lemma 2.8
+remark_2_9 Zaitsev/Proofs/ClassA.lean:1963 Remark 2.9
+lemma_2_11 Zaitsev/Proofs/Easy.lean:1014 Lemma 2.11
+lemma_3_1 Zaitsev/Proofs/Sec3.lean:1013 Lemma 3.1
+lemma_3_2 Zaitsev/Proofs/Sec3.lean:483 Lemma 3.2
+lemma_3_3 Zaitsev/Proofs/Sec3.lean:783 Lemma 3.3
+lemma_4_1 Zaitsev/Proofs/Sec4.lean:1118 Lemma 4.1
+lemma_4_2 Zaitsev/Proofs/Sec4.lean:433 Lemma 4.2
+lemma_4_3 Zaitsev/Proofs/Sec4.lean:782 Lemma 4.3
+claim_5_0 Zaitsev/Proofs/Quantile.lean:1501 Claim 5.0
+eq_5_12 Zaitsev/Proofs/Easy.lean:302 (5.12)
+lemma_5_1 Zaitsev/Proofs/Easy.lean:210 Lemma 5.1
+cor_5_3 Zaitsev/Proofs/Easy.lean:221 Corollary 5.3
+remark_5_4 Zaitsev/Proofs/Easy.lean:19 Remark 5.4
+lemma_6_1 Zaitsev/Proofs/Easy.lean:1454 Lemma 6.1
+lemma_6_2 Zaitsev/Proofs/Sec6a.lean:987 Lemma 6.2
+claim_6_14 Zaitsev/Proofs/Sec6b.lean:834 Claim (6.14)
+thm_6_4 Zaitsev/Proofs/Sec6h.lean:803 Theorem 6.4
+lemma_6_5 Zaitsev/Proofs/Sec6e.lean:1207 Lemma 6.5
+claim_6_61 Zaitsev/Proofs/Sec6f.lean:296 Claim (6.61)
+remark_7_1 Zaitsev/Proofs/Easy.lean:1731 Remark 7.1
+lemma_7_2 Zaitsev/Proofs/Sec7e.lean:456 Lemma 7.2
+claim_8_0 Zaitsev/Proofs/Sec8a.lean:463 Claim 8.0
+eq_8_9 Zaitsev/Proofs/Easy.lean:1331 (8.9)
+eq_8_14 Zaitsev/Proofs/Easy.lean:232 (8.11)–(8.14)
+lemma_8_1 Zaitsev/Proofs/Sec8c.lean:25 Lemma 8.1
+lemma_8_2 Zaitsev/Proofs/Sec8c.lean:702 Lemma 8.2
+lemma_8_3 Zaitsev/Proofs/Sec8c.lean:162 Lemma 8.3
+eq_8_98_8_100 Zaitsev/Proofs/Sec8d.lean:265 (8.94)–(8.98)
+thm_9_1 Zaitsev/Proofs/Final.lean:28 Theorem 9.1
+lemma_9_2 Zaitsev/Proofs/Sec9b.lean:1360 Lemma 9.2
+lemma_9_3 Zaitsev/Proofs/Easy.lean:350 Lemma 9.3

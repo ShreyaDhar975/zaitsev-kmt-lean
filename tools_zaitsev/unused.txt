@@ -1,0 +1,5 @@
+Zaitsev.Proofs.Quantile Zaitsev.Proved.ZQ_half_val
+Zaitsev.Proofs.Laplace Zaitsev.Proved.ZL_g_apply
+Zaitsev.Proofs.Cor14 Zaitsev.Proved.ZC_e_symm
+Zaitsev.Proofs.Sec6e Zaitsev.Proved.Z6e_pad_natAdd
+Zaitsev.Proofs.Sec6e Zaitsev.Proved.Z6e_pad_castAdd
