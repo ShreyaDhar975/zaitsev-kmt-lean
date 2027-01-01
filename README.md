@@ -1,5 +1,7 @@
 # zaitsev-kmt-lean
 
+By **Shreya Dhar** (University of Chicago), with Claude (Anthropic's AI model). Every proof is checked by Lean.
+
 This is a Lean 4 / Mathlib formalization of A. Yu. Zaitsev, *Multidimensional version of the results of Komlós, Major and Tusnády for vectors with finite exponential moments*, ESAIM: Probability and Statistics 2 (1998), 41–108.
 
 The formalization states and proves 49 statements of the paper, including the main Theorem 1.3 and Corollary 1.4, as the hypothesis-free theorems `Zaitsev.X`.
