@@ -13,7 +13,7 @@ The formalization states and proves 49 statements of the paper, including the ma
 - `Zaitsev/README.md`: what is proved, how to build and verify, the file map, modelling choices, and the corrections to the paper found during the formalization. Start here.
 - `Zaitsev/NOTES.md`: consolidated development notes, constants, and a record of the cleanup.
 - `Zaitsev/docs/`: blueprints, plans and the original per-file notes.
-- `source/zaitsev1998.pdf` and `Zaitsev/sources/zaitsev1996b.pdf`: the papers.
+- The papers themselves (Zaitsev 1998, ESAIM P&S; Zaitsev 1996) are not included for copyright reasons.
 
 ## Build
 
